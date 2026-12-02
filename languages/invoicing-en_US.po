@@ -1,9 +1,9 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: GetPaid 2.8.67\n"
+"Project-Id-Version: GetPaid 2.8.68\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-18 19:35+0530\n"
-"PO-Revision-Date: 2026-11-18 19:35+0530\n"
+"POT-Creation-Date: 2026-12-02 19:12+0530\n"
+"PO-Revision-Date: 2026-12-02 19:13+0530\n"
 "Last-Translator: AyeCode Ltd\n"
 "Language-Team: AyeCode Ltd <contact@ayecode.io>\n"
 "Language: en_US\n"
@@ -28,6 +28,8 @@ msgstr ""
 #: includes/abstracts/abstract-wpinv-privacy.php:66
 #: includes/admin/class-wpinv-admin-menus.php:44
 #: includes/admin/class-wpinv-admin-menus.php:45
+#: includes/class-getpaid-daily-maintenance.php:241
+#: includes/class-getpaid-daily-maintenance.php:258
 #: includes/class-wpinv-privacy.php:38 includes/wpinv-general-functions.php:492
 #: widgets/getpaid.php:25
 msgid "GetPaid"
@@ -262,7 +264,7 @@ msgid "Cancel"
 msgstr ""
 
 #: includes/admin/class-getpaid-admin.php:189
-#: includes/admin/class-getpaid-metaboxes.php:91
+#: includes/admin/class-getpaid-metaboxes.php:176
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-items.php:143
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-items.php:775
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-items.php:817
@@ -503,7 +505,7 @@ msgid "Date"
 msgstr ""
 
 #: includes/admin/class-getpaid-anonymization-logs.php:78
-#: includes/admin/class-getpaid-metaboxes.php:69
+#: includes/admin/class-getpaid-metaboxes.php:154
 msgid "Details"
 msgstr ""
 
@@ -583,19 +585,19 @@ msgctxt "Page title"
 msgid "Instant Direct Payment"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:54
+#: includes/admin/class-getpaid-metaboxes.php:139
 msgid "Discount Details"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:65
+#: includes/admin/class-getpaid-metaboxes.php:150
 msgid "Payment Form"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:80
+#: includes/admin/class-getpaid-metaboxes.php:165
 msgid "Item Details"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:84
+#: includes/admin/class-getpaid-metaboxes.php:169
 #: includes/admin/subscriptions.php:693 includes/class-getpaid-tax.php:118
 #: includes/invoice-functions.php:976
 #: includes/reports/class-getpaid-reports-report-earnings.php:26
@@ -606,65 +608,65 @@ msgstr ""
 msgid "Tax"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:88
+#: includes/admin/class-getpaid-metaboxes.php:173
 msgid "Item info"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:109
+#: includes/admin/class-getpaid-metaboxes.php:194
 #, php-format
 msgid "Resend %s"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:124
+#: includes/admin/class-getpaid-metaboxes.php:209
 #: includes/admin/subscriptions.php:147
 #: includes/wpinv-template-functions.php:855
 #: templates/subscriptions/subscription-details.php:109
 msgid "Related Subscriptions"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:126
+#: includes/admin/class-getpaid-metaboxes.php:211
 #: includes/admin/subscriptions.php:139
 #: templates/subscriptions/subscription-details.php:29
 msgid "Subscription Details"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:130
+#: includes/admin/class-getpaid-metaboxes.php:215
 msgid "Related Payments"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:139
+#: includes/admin/class-getpaid-metaboxes.php:224
 #: templates/emails/invoice-details.php:26
 #, php-format
 msgid "%s Details"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:148
+#: includes/admin/class-getpaid-metaboxes.php:233
 msgid "Payment Meta"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:151
+#: includes/admin/class-getpaid-metaboxes.php:236
 #: templates/emails/wpinv-email-billing-details.php:9
 msgid "Billing Details"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:158
+#: includes/admin/class-getpaid-metaboxes.php:243
 #: templates/emails/invoice-items.php:22 templates/invoice/line-items.php:14
 #, php-format
 msgid "%s Items"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:172
+#: includes/admin/class-getpaid-metaboxes.php:257
 #, php-format
 msgid "%s Notes"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:183
+#: includes/admin/class-getpaid-metaboxes.php:268
 #: includes/data/payment-form-elements.php:196
 #: templates/payment-forms/elements/address.php:81
 msgid "Shipping Address"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:188
+#: includes/admin/class-getpaid-metaboxes.php:273
 msgid "Payment Form Details"
 msgstr ""
 
@@ -3355,6 +3357,60 @@ msgctxt "BuddyPress my account payments sub nav"
 msgid "Billing"
 msgstr ""
 
+#: includes/class-getpaid-daily-maintenance.php:200
+msgid "GetPaid daily job"
+msgstr ""
+
+#: includes/class-getpaid-daily-maintenance.php:225
+msgid "Expiring subscriptions that were not renewed"
+msgstr ""
+
+#: includes/class-getpaid-daily-maintenance.php:226
+msgid "Subscription renewal reminders"
+msgstr ""
+
+#: includes/class-getpaid-daily-maintenance.php:227
+msgid "Overdue invoice reminders"
+msgstr ""
+
+#: includes/class-getpaid-daily-maintenance.php:228
+msgid "Data retention cleanup"
+msgstr ""
+
+#: includes/class-getpaid-daily-maintenance.php:238
+msgid "The GetPaid daily job is running"
+msgstr ""
+
+#: includes/class-getpaid-daily-maintenance.php:244
+msgid "GetPaid runs a job once a day through WP-Cron. These depend on it:"
+msgstr ""
+
+#: includes/class-getpaid-daily-maintenance.php:256
+msgid "The GetPaid daily job is not running"
+msgstr ""
+
+#: includes/class-getpaid-daily-maintenance.php:263
+msgid ""
+"The GetPaid daily job has not run on this site yet, or is not scheduled."
+msgstr ""
+
+#: includes/class-getpaid-daily-maintenance.php:267
+#, php-format
+msgid "The GetPaid daily job last ran %s ago."
+msgstr ""
+
+#: includes/class-getpaid-daily-maintenance.php:272
+msgid ""
+"This usually means WP-Cron is not running on this site. Until it runs again, "
+"these do not happen:"
+msgstr ""
+
+#: includes/class-getpaid-daily-maintenance.php:273
+msgid ""
+"Ask your host to check that WP-Cron (wp-cron.php) is being called, or set up "
+"a real cron job for it."
+msgstr ""
+
 #: includes/class-getpaid-invoice-notification-emails.php:140
 msgid "on receipt"
 msgstr ""
@@ -4303,34 +4359,46 @@ msgid ""
 "full\">PayPal Privacy Policy</a> for more details."
 msgstr ""
 
-#: includes/class-wpinv-subscriptions.php:189
+#: includes/class-wpinv-subscriptions.php:285
+#, php-format
+msgid ""
+"Renewal %1$s refunded: the subscription date moved back from %2$s to %3$s."
+msgstr ""
+
+#: includes/class-wpinv-subscriptions.php:285
+#, php-format
+msgid ""
+"Renewal %1$s paid again: the subscription date moved on from %2$s to %3$s."
+msgstr ""
+
+#: includes/class-wpinv-subscriptions.php:363
 #, php-format
 msgid "User has initiated a subscription cancellation #%d."
 msgstr ""
 
-#: includes/class-wpinv-subscriptions.php:599
+#: includes/class-wpinv-subscriptions.php:773
 msgid "Subscription updated"
 msgstr ""
 
-#: includes/class-wpinv-subscriptions.php:629
+#: includes/class-wpinv-subscriptions.php:803
 msgid ""
 "We are unable to renew this subscription as the parent invoice does not "
 "exist."
 msgstr ""
 
-#: includes/class-wpinv-subscriptions.php:632
+#: includes/class-wpinv-subscriptions.php:806
 msgid "This subscription has been renewed and extended."
 msgstr ""
 
-#: includes/class-wpinv-subscriptions.php:666
+#: includes/class-wpinv-subscriptions.php:840
 msgid "This subscription has been deleted."
 msgstr ""
 
-#: includes/class-wpinv-subscriptions.php:668
+#: includes/class-wpinv-subscriptions.php:842
 msgid "We are unable to delete this subscription. Please try again."
 msgstr ""
 
-#: includes/class-wpinv-subscriptions.php:717
+#: includes/class-wpinv-subscriptions.php:891
 msgid "Manage Subscription"
 msgstr ""
 
@@ -6918,7 +6986,7 @@ msgstr ""
 #: includes/data/email-settings.php:613 includes/data/email-settings.php:680
 #: includes/data/email-settings.php:736 includes/data/email-settings.php:792
 #: includes/data/email-settings.php:848 includes/data/email-settings.php:904
-#: includes/gateways/class-getpaid-paypal-gateway.php:905
+#: includes/gateways/class-getpaid-paypal-gateway.php:930
 msgid "Enable/Disable"
 msgstr ""
 
@@ -6930,7 +6998,7 @@ msgstr ""
 #: includes/data/email-settings.php:614 includes/data/email-settings.php:681
 #: includes/data/email-settings.php:737 includes/data/email-settings.php:793
 #: includes/data/email-settings.php:849 includes/data/email-settings.php:905
-#: includes/gateways/class-getpaid-paypal-gateway.php:906
+#: includes/gateways/class-getpaid-paypal-gateway.php:931
 msgid "Enable this email notification"
 msgstr ""
 
@@ -6942,7 +7010,7 @@ msgstr ""
 #: includes/data/email-settings.php:639 includes/data/email-settings.php:696
 #: includes/data/email-settings.php:752 includes/data/email-settings.php:808
 #: includes/data/email-settings.php:864 includes/data/email-settings.php:920
-#: includes/gateways/class-getpaid-paypal-gateway.php:921
+#: includes/gateways/class-getpaid-paypal-gateway.php:946
 msgid "Subject"
 msgstr ""
 
@@ -6968,7 +7036,7 @@ msgstr ""
 #: includes/data/email-settings.php:649 includes/data/email-settings.php:706
 #: includes/data/email-settings.php:762 includes/data/email-settings.php:818
 #: includes/data/email-settings.php:874 includes/data/email-settings.php:930
-#: includes/gateways/class-getpaid-paypal-gateway.php:931
+#: includes/gateways/class-getpaid-paypal-gateway.php:956
 msgid "Email Heading"
 msgstr ""
 
@@ -6987,7 +7055,7 @@ msgstr ""
 #: includes/data/email-settings.php:659 includes/data/email-settings.php:716
 #: includes/data/email-settings.php:772 includes/data/email-settings.php:828
 #: includes/data/email-settings.php:884 includes/data/email-settings.php:940
-#: includes/gateways/class-getpaid-paypal-gateway.php:941
+#: includes/gateways/class-getpaid-paypal-gateway.php:966
 msgid "Email Content"
 msgstr ""
 
@@ -7014,7 +7082,7 @@ msgstr ""
 #: includes/data/email-settings.php:621 includes/data/email-settings.php:688
 #: includes/data/email-settings.php:744 includes/data/email-settings.php:800
 #: includes/data/email-settings.php:856 includes/data/email-settings.php:912
-#: includes/gateways/class-getpaid-paypal-gateway.php:913
+#: includes/gateways/class-getpaid-paypal-gateway.php:938
 msgid "Enable Admin BCC"
 msgstr ""
 
@@ -7030,7 +7098,7 @@ msgstr ""
 #: includes/data/email-settings.php:225 includes/data/email-settings.php:404
 #: includes/data/email-settings.php:517 includes/data/email-settings.php:583
 #: includes/data/email-settings.php:650
-#: includes/gateways/class-getpaid-paypal-gateway.php:932
+#: includes/gateways/class-getpaid-paypal-gateway.php:957
 msgid "Enter the main heading contained within the email notification."
 msgstr ""
 
@@ -7108,7 +7176,7 @@ msgstr ""
 #: includes/data/email-settings.php:689 includes/data/email-settings.php:745
 #: includes/data/email-settings.php:801 includes/data/email-settings.php:857
 #: includes/data/email-settings.php:913
-#: includes/gateways/class-getpaid-paypal-gateway.php:914
+#: includes/gateways/class-getpaid-paypal-gateway.php:939
 msgid ""
 "Check if you want to send a copy of this notification email to the site "
 "admin."
@@ -13947,7 +14015,7 @@ msgid ""
 msgstr ""
 
 #: includes/gateways/class-getpaid-authorize-net-gateway.php:1285
-#: includes/gateways/class-getpaid-paypal-gateway.php:615
+#: includes/gateways/class-getpaid-paypal-gateway.php:640
 #: includes/gateways/class-getpaid-worldpay-gateway.php:534
 #, php-format
 msgid "Supported Currencies: %s"
@@ -13975,7 +14043,7 @@ msgstr ""
 
 #: includes/gateways/class-getpaid-authorize-net-gateway.php:1309
 #: includes/gateways/class-getpaid-authorize-net-gateway.php:1317
-#: includes/gateways/class-getpaid-paypal-gateway.php:688
+#: includes/gateways/class-getpaid-paypal-gateway.php:713
 msgid "Learn more."
 msgstr ""
 
@@ -14403,138 +14471,145 @@ msgstr ""
 msgid "Successfully refunded invoice #%1$s in PayPal. Refund ID: %2$s"
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:551
+#: includes/gateways/class-getpaid-paypal-gateway.php:558
 msgid " Customer requested cancellation"
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:560
+#: includes/gateways/class-getpaid-paypal-gateway.php:575
+#, php-format
+msgid ""
+"Subscription #%1$s was not cancelled in PayPal: it is not running there "
+"(PayPal status: %2$s), so there was nothing to cancel."
+msgstr ""
+
+#: includes/gateways/class-getpaid-paypal-gateway.php:585
 #, php-format
 msgid "An error occured while trying to cancel subscription #%s in PayPal."
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:577
+#: includes/gateways/class-getpaid-paypal-gateway.php:602
 #, php-format
 msgid "Successfully cancelled subscription #%s in PayPal."
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:600
+#: includes/gateways/class-getpaid-paypal-gateway.php:625
 #, php-format
 msgid ""
 "SANDBOX ENABLED. You can use sandbox testing accounts only. See the "
 "%1$sPayPal Sandbox Testing Guide%2$s for more details."
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:620
+#: includes/gateways/class-getpaid-paypal-gateway.php:645
 msgid ""
 "Pay via PayPal: you can pay with your credit card if you don't have a PayPal "
 "account."
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:629
-#: includes/gateways/class-getpaid-paypal-gateway.php:776
+#: includes/gateways/class-getpaid-paypal-gateway.php:654
+#: includes/gateways/class-getpaid-paypal-gateway.php:801
 msgid "Connect to PayPal"
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:636
+#: includes/gateways/class-getpaid-paypal-gateway.php:661
 msgid "Live Email Address"
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:637
+#: includes/gateways/class-getpaid-paypal-gateway.php:662
 msgid "The email address of your PayPal account."
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:644
+#: includes/gateways/class-getpaid-paypal-gateway.php:669
 msgid "Sandbox Email Address"
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:645
+#: includes/gateways/class-getpaid-paypal-gateway.php:670
 msgid "The email address of your sandbox PayPal account."
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:654
+#: includes/gateways/class-getpaid-paypal-gateway.php:679
 msgid "Live Client ID"
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:655
+#: includes/gateways/class-getpaid-paypal-gateway.php:680
 msgid ""
 "The client ID of your PayPal account. You can retrieve this from your PayPal "
 "developer account."
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:662
+#: includes/gateways/class-getpaid-paypal-gateway.php:687
 msgid "Sandbox Client ID"
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:663
+#: includes/gateways/class-getpaid-paypal-gateway.php:688
 msgid ""
 "The client ID of your sandbox PayPal account. You can retrieve this from "
 "your PayPal developer account."
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:671
+#: includes/gateways/class-getpaid-paypal-gateway.php:696
 msgid "Live Secret"
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:672
+#: includes/gateways/class-getpaid-paypal-gateway.php:697
 msgid ""
 "The secret of your PayPal account. You can retrieve this from your PayPal "
 "developer account."
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:679
+#: includes/gateways/class-getpaid-paypal-gateway.php:704
 msgid "Sandbox Secret"
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:680
+#: includes/gateways/class-getpaid-paypal-gateway.php:705
 msgid ""
 "The secret of your sandbox PayPal account. You can retrieve this from your "
 "PayPal developer account."
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:686
+#: includes/gateways/class-getpaid-paypal-gateway.php:711
 msgid "IPN Url"
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:688
+#: includes/gateways/class-getpaid-paypal-gateway.php:713
 msgid ""
 "If you've not enabled IPNs in your paypal account, use the above URL to "
 "enable them."
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:779
+#: includes/gateways/class-getpaid-paypal-gateway.php:804
 msgid "Connect to PayPal Sandbox"
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:861
+#: includes/gateways/class-getpaid-paypal-gateway.php:886
 msgid "Successfully connected your PayPal sandbox account"
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:866
+#: includes/gateways/class-getpaid-paypal-gateway.php:891
 msgid "Successfully connected your PayPal account"
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:898
+#: includes/gateways/class-getpaid-paypal-gateway.php:923
 msgid "Renewal Payment Failed (PayPal)"
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:899
+#: includes/gateways/class-getpaid-paypal-gateway.php:924
 msgid ""
 "These emails are sent to the customer when a PayPal renewal payment fails."
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:922
+#: includes/gateways/class-getpaid-paypal-gateway.php:947
 msgid "Enter the subject line for this email."
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:925
+#: includes/gateways/class-getpaid-paypal-gateway.php:950
 msgid "[{site_title}] Payment Failed"
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:935
+#: includes/gateways/class-getpaid-paypal-gateway.php:960
 msgid "Payment Failed"
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:944
+#: includes/gateways/class-getpaid-paypal-gateway.php:969
 msgid ""
 "<p>Hi {name},</p><p>We were unable to process your subscription payment. <a "
 "class=\"btn btn-success\" href=\"{subscription_url}\">Update your payment "
