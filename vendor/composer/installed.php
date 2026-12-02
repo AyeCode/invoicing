@@ -3,7 +3,7 @@
         'name' => 'ayecode/invoicing',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => 'b72a35a8eba950e7c762d9a43fb4232662573ee8',
+        'reference' => '89b87bfe5c2a7627a7d698cad4b48816ac3493a3',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -22,7 +22,7 @@
         'ayecode/invoicing' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => 'b72a35a8eba950e7c762d9a43fb4232662573ee8',
+            'reference' => '89b87bfe5c2a7627a7d698cad4b48816ac3493a3',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

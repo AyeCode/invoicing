@@ -4,7 +4,7 @@ Donate link: https://www.ko-fi.com/stiofan
 Tags:  payments, invoicing, Paypal, Stripe, payment
 Requires at least: 6.0
 Tested up to: 7.1
-Stable tag: 2.8.67
+Stable tag: 2.8.68
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -146,7 +146,7 @@ Automatic updates should work seamlessly. To avoid unforeseen problems, we alway
 
 == Changelog ==
 
-= 2.8.68 - TBD =
+= 2.8.68 - 2026-12-02 =
 * A payment form's refunded, failed and cancelled amounts were never counted, and an invoice whose payment form no longer exists created an empty payment form each time it was refunded, cancelled or failed. Amounts are counted from this update on, earlier invoices are not added, and empty forms already created are not removed - FIXED
 * Site Health (Tools > Site Health) reports when the GetPaid daily job has not run for two days: it expires subscriptions and sends renewal and overdue reminders. Add-ons can list what they run on it with the getpaid_daily_maintenance_tasks filter - ADDED
 * Cancelling a subscription that is no longer running in PayPal (e.g. cancelled by the customer in their PayPal account, expired or never approved) showed "An error occured while trying to cancel subscription in PayPal": nothing is left to cancel there, so no error is shown and a note is added to the invoice - FIXED
