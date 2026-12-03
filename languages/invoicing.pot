@@ -3,9 +3,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: GetPaid 2.8.68\n"
+"Project-Id-Version: GetPaid 2.8.69\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/invoicing\n"
-"POT-Creation-Date: 2026-12-02 19:12+0530\n"
+"POT-Creation-Date: 2026-12-03 19:11+0530\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -98,7 +98,7 @@ msgstr ""
 #: includes/class-wpinv-privacy-exporters.php:115
 #: includes/data/default-payment-form.php:117
 #: includes/data/payment-form-elements.php:290
-#: includes/wpinv-address-functions.php:139
+#: includes/wpinv-address-functions.php:161
 #: templates/emails/wpinv-email-billing-details.php:33
 msgid "Company"
 msgstr ""
@@ -106,7 +106,7 @@ msgstr ""
 #: includes/admin/class-getpaid-admin-profile.php:55
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-address.php:257
 #: includes/data/payment-form-elements.php:301
-#: includes/wpinv-address-functions.php:140
+#: includes/wpinv-address-functions.php:162
 msgid "Company ID"
 msgstr ""
 
@@ -116,7 +116,7 @@ msgstr ""
 #: includes/data/default-payment-form.php:57
 #: includes/data/payment-form-elements.php:191
 #: includes/data/payment-form-elements.php:224
-#: includes/wpinv-address-functions.php:133
+#: includes/wpinv-address-functions.php:155
 #: templates/emails/wpinv-email-billing-details.php:38
 msgid "Address"
 msgstr ""
@@ -126,7 +126,7 @@ msgstr ""
 #: includes/class-wpinv-privacy-exporters.php:127
 #: includes/data/default-payment-form.php:67
 #: includes/data/payment-form-elements.php:235
-#: includes/wpinv-address-functions.php:134
+#: includes/wpinv-address-functions.php:156
 msgid "City"
 msgstr ""
 
@@ -164,7 +164,7 @@ msgstr ""
 #: includes/data/admin-settings.php:421
 #: includes/data/default-payment-form.php:127
 #: includes/data/payment-form-elements.php:312
-#: includes/invoice-functions.php:1290 includes/wpinv-address-functions.php:141
+#: includes/invoice-functions.php:1290 includes/wpinv-address-functions.php:163
 msgid "VAT Number"
 msgstr ""
 
@@ -1335,7 +1335,7 @@ msgstr ""
 #: includes/class-wpinv-privacy-exporters.php:103
 #: includes/data/default-payment-form.php:37
 #: includes/data/payment-form-elements.php:202
-#: includes/wpinv-address-functions.php:131 widgets/checkout.php:90
+#: includes/wpinv-address-functions.php:153 widgets/checkout.php:90
 msgid "First Name"
 msgstr ""
 
@@ -1343,7 +1343,7 @@ msgstr ""
 #: includes/class-wpinv-privacy-exporters.php:107
 #: includes/data/default-payment-form.php:47
 #: includes/data/payment-form-elements.php:213
-#: includes/wpinv-address-functions.php:132 widgets/checkout.php:103
+#: includes/wpinv-address-functions.php:154 widgets/checkout.php:103
 msgid "Last Name"
 msgstr ""
 
@@ -1352,7 +1352,7 @@ msgstr ""
 #: includes/admin/views/html-tax-rates-edit.php:34
 #: includes/data/default-payment-form.php:77
 #: includes/data/payment-form-elements.php:246
-#: includes/wpinv-address-functions.php:135
+#: includes/wpinv-address-functions.php:157
 msgid "Country"
 msgstr ""
 
@@ -1365,7 +1365,7 @@ msgstr ""
 #: includes/class-wpinv-ajax.php:1061 includes/class-wpinv-ajax.php:1063
 #: includes/class-wpinv-ajax.php:1075
 #: includes/class-wpinv-privacy-exporters.php:131
-#: includes/wpinv-address-functions.php:136
+#: includes/wpinv-address-functions.php:158
 msgid "State"
 msgstr ""
 
@@ -4118,7 +4118,7 @@ msgid "Email Address"
 msgstr ""
 
 #: includes/class-wpinv-privacy-exporters.php:119
-#: includes/wpinv-address-functions.php:138
+#: includes/wpinv-address-functions.php:160
 msgid "Phone Number"
 msgstr ""
 
@@ -15132,7 +15132,7 @@ msgstr ""
 msgid "Display GetPaid items on BuddyPress account pages."
 msgstr ""
 
-#: includes/wpinv-address-functions.php:137
+#: includes/wpinv-address-functions.php:159
 msgid "Zip/Postal Code"
 msgstr ""
 

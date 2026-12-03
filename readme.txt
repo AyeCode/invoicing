@@ -4,7 +4,7 @@ Donate link: https://www.ko-fi.com/stiofan
 Tags:  payments, invoicing, Paypal, Stripe, payment
 Requires at least: 6.0
 Tested up to: 7.1
-Stable tag: 2.8.68
+Stable tag: 2.8.69
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -146,8 +146,8 @@ Automatic updates should work seamlessly. To avoid unforeseen problems, we alway
 
 == Changelog ==
 
-= 2.8.69 - TBD =
-* Guest checkout could overwrite a registered user's saved address - FIXED
+= 2.8.69 - 2026-12-03 =
+* Guest checkout could overwrite a registered user's saved address - FIXED/SECURITY
 
 = 2.8.68 - 2026-12-02 =
 * A payment form's refunded, failed and cancelled amounts were never counted, and an invoice whose payment form no longer exists created an empty payment form each time it was refunded, cancelled or failed. Amounts are counted from this update on, earlier invoices are not added, and empty forms already created are not removed - FIXED
