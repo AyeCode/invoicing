@@ -90,22 +90,45 @@ function wpinv_store_address() {
 }
 
 /**
+ * Checks whether the current user may read or update the saved address of an invoice's customer.
+ *
+ * True only for the logged-in owner of the invoice, or a user who can manage invoices.
+ *
+ * @param WPInv_Invoice $invoice
+ * @return bool
+ */
+function getpaid_can_use_invoice_customer_address( $invoice ) {
+    $user_id = (int) $invoice->get_user_id();
+
+    $can_use = ! empty( $user_id ) && is_user_logged_in() && (
+        (int) get_current_user_id() === $user_id
+        || wpinv_current_user_can( 'view_invoice', array( 'invoice' => $invoice ) )
+        || current_user_can( 'view_invoices', $invoice->get_id() )
+    );
+
+    return (bool) apply_filters( 'getpaid_can_use_invoice_customer_address', $can_use, $invoice );
+}
+
+/**
  * (Maybe) adds the default address to an invoice.
  *
  * @param WPInv_Invoice $invoice
  */
 function getpaid_maybe_add_default_address( &$invoice ) {
-
-    $user_id = $invoice->get_user_id();
+    $user_id = (int) $invoice->get_user_id();
 
     // Abort if the invoice belongs to no one.
     if ( empty( $user_id ) ) {
         return;
     }
 
+    // Copy a user's saved address onto an invoice for allowed user only.
+    if ( ! getpaid_can_use_invoice_customer_address( $invoice ) ) {
+        return;
+    }
+
     // Fill in defaults whenever necessary.
     foreach ( wpinv_get_user_address( $user_id ) as $key => $value ) {
-
         if ( is_callable( $invoice, "get_$key" ) ) {
             $current = call_user_func( array( $invoice, "get_$key" ) );
 
@@ -113,9 +136,8 @@ function getpaid_maybe_add_default_address( &$invoice ) {
                 $method = "set_$key";
                 $invoice->$method( $value );
             }
-}
-}
-
+        }
+    }
 }
 
 /**
@@ -166,7 +188,6 @@ function getpaid_is_address_field_whitelisted( $key ) {
  * @param WPInv_Invoice $invoice
  */
 function getpaid_save_invoice_user_address( $invoice ) {
-
     // Retrieve the invoice.
     $invoice = wpinv_get_invoice( $invoice );
 
@@ -182,14 +203,16 @@ function getpaid_save_invoice_user_address( $invoice ) {
         $customer->clone_user( $invoice->get_user_id() );
     }
 
-    foreach ( array_keys( getpaid_user_address_fields() ) as $field ) {
+    // Only update the saved customer address for the logged-in owner, or a user who can manage invoices.
+    if ( getpaid_can_use_invoice_customer_address( $invoice ) ) {
+        foreach ( array_keys( getpaid_user_address_fields() ) as $field ) {
+            if ( is_callable( array( $invoice, "get_$field" ) ) ) {
+                $value = call_user_func( array( $invoice, "get_$field" ) );
 
-        if ( is_callable( array( $invoice, "get_$field" ) ) ) {
-            $value = call_user_func( array( $invoice, "get_$field" ) );
-
-            // Only save if it is not empty.
-            if ( ! empty( $value ) ) {
-                $customer->set( $field, sanitize_text_field( $value ) );
+                // Only save if it is not empty.
+                if ( ! empty( $value ) ) {
+                    $customer->set( $field, sanitize_text_field( $value ) );
+                }
             }
         }
     }
