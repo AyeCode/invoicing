@@ -149,6 +149,9 @@ Automatic updates should work seamlessly. To avoid unforeseen problems, we alway
 = 2.8.70 - TBD =
 * Receipt page shows broken for overdue unpaid invoices - FIXED
 * Manually renewing a subscription did not save a transaction ID on the renewal invoice - FIXED
+* Refunding an invoice from the admin kept loading the page after the redirect - FIXED
+* Connecting PayPal could clear the saved PayPal email when PayPal did not return account details - FIXED
+* Payment processing page escapes its redirect URL - FIXED
 
 = 2.8.69 - 2026-12-03 =
 * Guest checkout could overwrite a registered user's saved address - FIXED/SECURITY

@@ -274,7 +274,8 @@ function getpaid_get_tab_url( $tab, $default ) {
 	if ( empty( $getpaid_tab_url ) ) {
 		$url = $default;
 	} else {
-		$url = sprintf( $getpaid_tab_url, $tab );
+		// Not sprintf(): the URL may hold percent-encoded characters (e.g. %d0 in a non-ASCII slug).
+		$url = str_replace( '%s', rawurlencode( $tab ), $getpaid_tab_url );
 	}
 
 	/**
