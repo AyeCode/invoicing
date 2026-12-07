@@ -4,7 +4,7 @@
  *
  * This template can be overridden by copying it to yourtheme/invoicing/invoice-receipt.php.
  *
- * @version 2.8.66
+ * @version 2.8.70
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -72,7 +72,8 @@ if ( $invoice->is_paid() ) {
             array(
                 'type'    => 'danger',
                 'content' => sprintf(
-                    __( 'This invoice was due on %.', 'invoicing' ),
+                    // translators: %s: invoice due date.
+                    __( 'This invoice was due on %s.', 'invoicing' ),
                     getpaid_format_date_value( $invoice->get_due_date() )
                 ),
             )
