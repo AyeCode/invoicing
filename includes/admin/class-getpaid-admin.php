@@ -502,6 +502,7 @@ class GetPaid_Admin {
 		wp_safe_redirect(
 			remove_query_arg( array( 'getpaid-admin-action', 'getpaid-nonce', 'invoice_id', 'getpaid_cancel_subscription', 'getpaid_refund_remote' ) )
 		);
+		exit;
 	}
 
 	/**
