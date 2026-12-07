@@ -148,6 +148,7 @@ Automatic updates should work seamlessly. To avoid unforeseen problems, we alway
 
 = 2.8.70 - TBD =
 * Receipt page shows broken for overdue unpaid invoices - FIXED
+* Manually renewing a subscription did not save a transaction ID on the renewal invoice - FIXED
 
 = 2.8.69 - 2026-12-03 =
 * Guest checkout could overwrite a registered user's saved address - FIXED/SECURITY

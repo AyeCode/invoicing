@@ -560,6 +560,10 @@ class WPInv_Subscriptions {
     public function maybe_update_invoice_subscription( $invoice ) {
         global $getpaid_subscriptions_skip_invoice_update;
 
+        if ( ! $invoice instanceof WPInv_Invoice ) {
+            return;
+        }
+
         // Avoid infinite loops.
         if ( ! empty( $getpaid_subscriptions_skip_invoice_update ) ) {
             return;
@@ -797,7 +801,7 @@ class WPInv_Subscriptions {
 
             do_action( 'getpaid_admin_renew_subscription', $subscription );
 
-            $args = array( 'transaction_id', $subscription->get_parent_invoice()->generate_key( 'renewal_' ) );
+            $args = array( 'transaction_id' => $subscription->get_parent_invoice()->generate_key( 'renewal_' ) );
 
             if ( ! $subscription->add_payment( $args ) ) {
                 getpaid_admin()->show_error( __( 'We are unable to renew this subscription as the parent invoice does not exist.', 'invoicing' ) );
