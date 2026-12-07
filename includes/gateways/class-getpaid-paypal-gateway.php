@@ -749,11 +749,12 @@ class GetPaid_Paypal_Gateway extends GetPaid_Payment_Gateway {
 	 * Retrieves the PayPal connect URL when using the setup wizzard.
 	 *
 	 *
-     * @param array $data
-     * @return string
+	 * @param array $data
+	 * @return string
 	 */
 	public static function maybe_get_connect_url( $url = '', $data = array() ) {
-		return self::get_connect_url( false, urldecode( $data['redirect'] ) );
+		$redirect = isset( $data['redirect'] ) && is_string( $data['redirect'] ) ? urldecode( $data['redirect'] ) : '';
+		return self::get_connect_url( false, $redirect );
 	}
 
 	/**
@@ -877,17 +878,38 @@ class GetPaid_Paypal_Gateway extends GetPaid_Payment_Gateway {
 			} else {
 
 				// Create application.
-				$user_info = json_decode( wp_remote_retrieve_body( $user_info ) );
+				$user_info     = json_decode( wp_remote_retrieve_body( $user_info ) );
+				$paypal_email  = ( is_object( $user_info ) && ! empty( $user_info->emails ) && is_array( $user_info->emails ) && ! empty( $user_info->emails[0]->value ) ) ? sanitize_email( $user_info->emails[0]->value ) : '';
+				$refresh_token = isset( $data['refresh_token'] ) && is_string( $data['refresh_token'] ) ? sanitize_text_field( urldecode( $data['refresh_token'] ) ) : '';
+				$expires_in    = isset( $data['expires_in'] ) ? absint( $data['expires_in'] ) : 0;
+				$cached_token  = isset( $data['access_token'] ) && is_string( $data['access_token'] ) ? sanitize_text_field( urldecode( $data['access_token'] ) ) : '';
 
-				if ( $sandbox ) {
-					wpinv_update_option( 'paypal_sandbox_email', sanitize_email( $user_info->emails[0]->value ) );
-					wpinv_update_option( 'paypal_sandbox_refresh_token', sanitize_text_field( urldecode( $data['refresh_token'] ) ) );
-					set_transient( 'getpaid_paypal_sandbox_access_token', sanitize_text_field( urldecode( $data['access_token'] ) ), (int) $data['expires_in'] );
+				// Keep the existing settings when PayPal did not return the account details.
+				if ( empty( $paypal_email ) || ! is_email( $paypal_email ) ) {
+					getpaid_admin()->show_error( __( 'Could not retrieve your PayPal account details. Please try connecting again.', 'invoicing' ) );
+				} elseif ( $sandbox ) {
+					wpinv_update_option( 'paypal_sandbox_email', $paypal_email );
+
+					if ( '' !== $refresh_token ) {
+						wpinv_update_option( 'paypal_sandbox_refresh_token', $refresh_token );
+					}
+
+					if ( '' !== $cached_token && $expires_in > 0 ) {
+						set_transient( 'getpaid_paypal_sandbox_access_token', $cached_token, $expires_in );
+					}
+
 					getpaid_admin()->show_success( __( 'Successfully connected your PayPal sandbox account', 'invoicing' ) );
 				} else {
-					wpinv_update_option( 'paypal_email', sanitize_email( $user_info->emails[0]->value ) );
-					wpinv_update_option( 'paypal_refresh_token', sanitize_text_field( urldecode( $data['refresh_token'] ) ) );
-					set_transient( 'getpaid_paypal_access_token', sanitize_text_field( urldecode( $data['access_token'] ) ), (int) $data['expires_in'] );
+					wpinv_update_option( 'paypal_email', $paypal_email );
+
+					if ( '' !== $refresh_token ) {
+						wpinv_update_option( 'paypal_refresh_token', $refresh_token );
+					}
+
+					if ( '' !== $cached_token && $expires_in > 0 ) {
+						set_transient( 'getpaid_paypal_access_token', $cached_token, $expires_in );
+					}
+
 					getpaid_admin()->show_success( __( 'Successfully connected your PayPal account', 'invoicing' ) );
 				}
 			}
