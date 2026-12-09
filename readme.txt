@@ -152,6 +152,7 @@ Automatic updates should work seamlessly. To avoid unforeseen problems, we alway
 * Refunding an invoice from the admin kept loading the page after the redirect - FIXED
 * Connecting PayPal could clear the saved PayPal email when PayPal did not return account details - FIXED
 * Payment processing page escapes its redirect URL - FIXED
+* Update AUI 0.2.61 - UPDATED
 
 = 2.8.69 - 2026-12-03 =
 * Guest checkout could overwrite a registered user's saved address - FIXED/SECURITY
