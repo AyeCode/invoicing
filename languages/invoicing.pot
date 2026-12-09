@@ -3,9 +3,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: GetPaid 2.8.69\n"
+"Project-Id-Version: GetPaid 2.8.70\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/invoicing\n"
-"POT-Creation-Date: 2026-12-03 19:11+0530\n"
+"POT-Creation-Date: 2026-12-09 18:45+0530\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -364,86 +364,86 @@ msgstr ""
 msgid "Invoice refunded successfully."
 msgstr ""
 
-#: includes/admin/class-getpaid-admin.php:526
+#: includes/admin/class-getpaid-admin.php:527
 msgid "(copy)"
 msgstr ""
 
-#: includes/admin/class-getpaid-admin.php:532
+#: includes/admin/class-getpaid-admin.php:533
 msgid "Form duplicated successfully"
 msgstr ""
 
-#: includes/admin/class-getpaid-admin.php:535
+#: includes/admin/class-getpaid-admin.php:536
 msgid "Unable to duplicate form"
 msgstr ""
 
-#: includes/admin/class-getpaid-admin.php:566
+#: includes/admin/class-getpaid-admin.php:567
 msgid "Form stats reset successfully"
 msgstr ""
 
-#: includes/admin/class-getpaid-admin.php:592
+#: includes/admin/class-getpaid-admin.php:593
 msgid "Payment reminder was successfully sent to the customer"
 msgstr ""
 
-#: includes/admin/class-getpaid-admin.php:594
+#: includes/admin/class-getpaid-admin.php:595
 msgid "Could not sent payment reminder to the customer"
 msgstr ""
 
-#: includes/admin/class-getpaid-admin.php:620
+#: includes/admin/class-getpaid-admin.php:621
 msgid "GetPaid pages updated."
 msgstr ""
 
-#: includes/admin/class-getpaid-admin.php:630
+#: includes/admin/class-getpaid-admin.php:631
 msgid "Permalinks refreshed."
 msgstr ""
 
-#: includes/admin/class-getpaid-admin.php:646
+#: includes/admin/class-getpaid-admin.php:647
 msgid "Your GetPaid tables have been updated:"
 msgstr ""
 
-#: includes/admin/class-getpaid-admin.php:648
+#: includes/admin/class-getpaid-admin.php:649
 msgid "Your GetPaid tables have been updated."
 msgstr ""
 
-#: includes/admin/class-getpaid-admin.php:668
+#: includes/admin/class-getpaid-admin.php:669
 msgid "Your invoices have been migrated."
 msgstr ""
 
-#: includes/admin/class-getpaid-admin.php:685
+#: includes/admin/class-getpaid-admin.php:686
 #: includes/reports/class-getpaid-graph-downloader.php:53
 msgid "Unsupported server"
 msgstr ""
 
-#: includes/admin/class-getpaid-admin.php:723
+#: includes/admin/class-getpaid-admin.php:724
 msgid "Sorry, you are not allowed to install plugins on this site."
 msgstr ""
 
-#: includes/admin/class-getpaid-admin.php:832
+#: includes/admin/class-getpaid-admin.php:833
 msgid "Discounts have been recalculated."
 msgstr ""
 
-#: includes/admin/class-getpaid-admin.php:854
+#: includes/admin/class-getpaid-admin.php:855
 #, php-format
 msgid "Strings are added in the file <b>%s</b> for translation."
 msgstr ""
 
-#: includes/admin/class-getpaid-admin.php:857
+#: includes/admin/class-getpaid-admin.php:858
 #, php-format
 msgid "There was a problem creating the file <b>%s</b>. Please check file permissions."
 msgstr ""
 
-#: includes/admin/class-getpaid-admin.php:993
+#: includes/admin/class-getpaid-admin.php:994
 msgid "Some GetPaid pages are missing. To use GetPaid without any issues, click the button below to generate the missing pages."
 msgstr ""
 
-#: includes/admin/class-getpaid-admin.php:994
+#: includes/admin/class-getpaid-admin.php:995
 msgid "Generate Pages"
 msgstr ""
 
-#: includes/admin/class-getpaid-admin.php:1006
+#: includes/admin/class-getpaid-admin.php:1007
 msgid "GetPaid Test Gateway is active. Disable it before accepting real payments."
 msgstr ""
 
-#: includes/admin/class-getpaid-admin.php:1007
+#: includes/admin/class-getpaid-admin.php:1008
 msgid "Disable Test Gateway"
 msgstr ""
 
@@ -1072,7 +1072,7 @@ msgid "View Subscription"
 msgstr ""
 
 #: includes/admin/class-wpinv-subscriptions-list-table.php:280
-#: templates/invoice-receipt.php:106
+#: templates/invoice-receipt.php:107
 msgid "View Invoice"
 msgstr ""
 
@@ -4242,27 +4242,27 @@ msgstr ""
 msgid "User has initiated a subscription cancellation #%d."
 msgstr ""
 
-#: includes/class-wpinv-subscriptions.php:773
+#: includes/class-wpinv-subscriptions.php:777
 msgid "Subscription updated"
 msgstr ""
 
-#: includes/class-wpinv-subscriptions.php:803
+#: includes/class-wpinv-subscriptions.php:807
 msgid "We are unable to renew this subscription as the parent invoice does not exist."
 msgstr ""
 
-#: includes/class-wpinv-subscriptions.php:806
+#: includes/class-wpinv-subscriptions.php:810
 msgid "This subscription has been renewed and extended."
 msgstr ""
 
-#: includes/class-wpinv-subscriptions.php:840
+#: includes/class-wpinv-subscriptions.php:844
 msgid "This subscription has been deleted."
 msgstr ""
 
-#: includes/class-wpinv-subscriptions.php:842
+#: includes/class-wpinv-subscriptions.php:846
 msgid "We are unable to delete this subscription. Please try again."
 msgstr ""
 
-#: includes/class-wpinv-subscriptions.php:891
+#: includes/class-wpinv-subscriptions.php:895
 msgid "Manage Subscription"
 msgstr ""
 
@@ -6791,7 +6791,7 @@ msgstr ""
 #: includes/data/email-settings.php:613 includes/data/email-settings.php:680
 #: includes/data/email-settings.php:736 includes/data/email-settings.php:792
 #: includes/data/email-settings.php:848 includes/data/email-settings.php:904
-#: includes/gateways/class-getpaid-paypal-gateway.php:930
+#: includes/gateways/class-getpaid-paypal-gateway.php:952
 msgid "Enable/Disable"
 msgstr ""
 
@@ -6803,7 +6803,7 @@ msgstr ""
 #: includes/data/email-settings.php:614 includes/data/email-settings.php:681
 #: includes/data/email-settings.php:737 includes/data/email-settings.php:793
 #: includes/data/email-settings.php:849 includes/data/email-settings.php:905
-#: includes/gateways/class-getpaid-paypal-gateway.php:931
+#: includes/gateways/class-getpaid-paypal-gateway.php:953
 msgid "Enable this email notification"
 msgstr ""
 
@@ -6815,7 +6815,7 @@ msgstr ""
 #: includes/data/email-settings.php:639 includes/data/email-settings.php:696
 #: includes/data/email-settings.php:752 includes/data/email-settings.php:808
 #: includes/data/email-settings.php:864 includes/data/email-settings.php:920
-#: includes/gateways/class-getpaid-paypal-gateway.php:946
+#: includes/gateways/class-getpaid-paypal-gateway.php:968
 msgid "Subject"
 msgstr ""
 
@@ -6839,7 +6839,7 @@ msgstr ""
 #: includes/data/email-settings.php:649 includes/data/email-settings.php:706
 #: includes/data/email-settings.php:762 includes/data/email-settings.php:818
 #: includes/data/email-settings.php:874 includes/data/email-settings.php:930
-#: includes/gateways/class-getpaid-paypal-gateway.php:956
+#: includes/gateways/class-getpaid-paypal-gateway.php:978
 msgid "Email Heading"
 msgstr ""
 
@@ -6856,7 +6856,7 @@ msgstr ""
 #: includes/data/email-settings.php:659 includes/data/email-settings.php:716
 #: includes/data/email-settings.php:772 includes/data/email-settings.php:828
 #: includes/data/email-settings.php:884 includes/data/email-settings.php:940
-#: includes/gateways/class-getpaid-paypal-gateway.php:966
+#: includes/gateways/class-getpaid-paypal-gateway.php:988
 msgid "Email Content"
 msgstr ""
 
@@ -6879,7 +6879,7 @@ msgstr ""
 #: includes/data/email-settings.php:621 includes/data/email-settings.php:688
 #: includes/data/email-settings.php:744 includes/data/email-settings.php:800
 #: includes/data/email-settings.php:856 includes/data/email-settings.php:912
-#: includes/gateways/class-getpaid-paypal-gateway.php:938
+#: includes/gateways/class-getpaid-paypal-gateway.php:960
 msgid "Enable Admin BCC"
 msgstr ""
 
@@ -6895,7 +6895,7 @@ msgstr ""
 #: includes/data/email-settings.php:225 includes/data/email-settings.php:404
 #: includes/data/email-settings.php:517 includes/data/email-settings.php:583
 #: includes/data/email-settings.php:650
-#: includes/gateways/class-getpaid-paypal-gateway.php:957
+#: includes/gateways/class-getpaid-paypal-gateway.php:979
 msgid "Enter the main heading contained within the email notification."
 msgstr ""
 
@@ -6961,7 +6961,7 @@ msgstr ""
 #: includes/data/email-settings.php:689 includes/data/email-settings.php:745
 #: includes/data/email-settings.php:801 includes/data/email-settings.php:857
 #: includes/data/email-settings.php:913
-#: includes/gateways/class-getpaid-paypal-gateway.php:939
+#: includes/gateways/class-getpaid-paypal-gateway.php:961
 msgid "Check if you want to send a copy of this notification email to the site admin."
 msgstr ""
 
@@ -14193,7 +14193,7 @@ msgid "Pay via PayPal: you can pay with your credit card if you don't have a Pay
 msgstr ""
 
 #: includes/gateways/class-getpaid-paypal-gateway.php:654
-#: includes/gateways/class-getpaid-paypal-gateway.php:801
+#: includes/gateways/class-getpaid-paypal-gateway.php:802
 msgid "Connect to PayPal"
 msgstr ""
 
@@ -14253,39 +14253,43 @@ msgstr ""
 msgid "If you've not enabled IPNs in your paypal account, use the above URL to enable them."
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:804
+#: includes/gateways/class-getpaid-paypal-gateway.php:805
 msgid "Connect to PayPal Sandbox"
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:886
+#: includes/gateways/class-getpaid-paypal-gateway.php:889
+msgid "Could not retrieve your PayPal account details. Please try connecting again."
+msgstr ""
+
+#: includes/gateways/class-getpaid-paypal-gateway.php:901
 msgid "Successfully connected your PayPal sandbox account"
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:891
+#: includes/gateways/class-getpaid-paypal-gateway.php:913
 msgid "Successfully connected your PayPal account"
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:923
+#: includes/gateways/class-getpaid-paypal-gateway.php:945
 msgid "Renewal Payment Failed (PayPal)"
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:924
+#: includes/gateways/class-getpaid-paypal-gateway.php:946
 msgid "These emails are sent to the customer when a PayPal renewal payment fails."
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:947
+#: includes/gateways/class-getpaid-paypal-gateway.php:969
 msgid "Enter the subject line for this email."
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:950
+#: includes/gateways/class-getpaid-paypal-gateway.php:972
 msgid "[{site_title}] Payment Failed"
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:960
+#: includes/gateways/class-getpaid-paypal-gateway.php:982
 msgid "Payment Failed"
 msgstr ""
 
-#: includes/gateways/class-getpaid-paypal-gateway.php:969
+#: includes/gateways/class-getpaid-paypal-gateway.php:991
 msgid "<p>Hi {name},</p><p>We were unable to process your subscription payment. <a class=\"btn btn-success\" href=\"{subscription_url}\">Update your payment details</a></p>"
 msgstr ""
 
@@ -15092,43 +15096,43 @@ msgstr ""
 msgid "This tab has no content or content callback."
 msgstr ""
 
-#: includes/user-functions.php:303
+#: includes/user-functions.php:304
 msgid "Your must be logged in to view this section"
 msgstr ""
 
-#: includes/user-functions.php:387
+#: includes/user-functions.php:388
 msgid "Other email addresses"
 msgstr ""
 
-#: includes/user-functions.php:392
+#: includes/user-functions.php:393
 msgid "Optionally provide other email addresses where we should send payment notifications"
 msgstr ""
 
-#: includes/user-functions.php:403
+#: includes/user-functions.php:404
 msgid "Save Address"
 msgstr ""
 
-#: includes/user-functions.php:404
+#: includes/user-functions.php:405
 msgid "New invoices will use this address as the billing address."
 msgstr ""
 
-#: includes/user-functions.php:618 includes/user-functions.php:623
+#: includes/user-functions.php:619 includes/user-functions.php:624
 msgid "UsersWP"
 msgstr ""
 
-#: includes/user-functions.php:629 includes/user-functions.php:738
+#: includes/user-functions.php:630 includes/user-functions.php:739
 msgid "Enable Integration"
 msgstr ""
 
-#: includes/user-functions.php:630
+#: includes/user-functions.php:631
 msgid "Display GetPaid items on UsersWP account page."
 msgstr ""
 
-#: includes/user-functions.php:727 includes/user-functions.php:732
+#: includes/user-functions.php:728 includes/user-functions.php:733
 msgid "BuddyPress"
 msgstr ""
 
-#: includes/user-functions.php:739
+#: includes/user-functions.php:740
 msgid "Display GetPaid items on BuddyPress account pages."
 msgstr ""
 
@@ -15669,24 +15673,25 @@ msgstr ""
 msgid "Sometimes it takes a few minutes for us to verify your payment. We'll notify you as soon as we've verified the payment."
 msgstr ""
 
-#: templates/invoice-receipt.php:75
-msgid "This invoice was due on %."
+#: templates/invoice-receipt.php:76
+#, php-format
+msgid "This invoice was due on %s."
 msgstr ""
 
-#: templates/invoice-receipt.php:86
+#: templates/invoice-receipt.php:87
 msgid "This invoice needs payment."
 msgstr ""
 
-#: templates/invoice-receipt.php:100
+#: templates/invoice-receipt.php:101
 #: templates/invoice/header-left-actions.php:19
 msgid "Pay For Invoice"
 msgstr ""
 
-#: templates/invoice-receipt.php:112
+#: templates/invoice-receipt.php:113
 msgid "Invoice History"
 msgstr ""
 
-#: templates/invoice-receipt.php:164
+#: templates/invoice-receipt.php:165
 msgid "Invoice Details"
 msgstr ""
 
@@ -16505,7 +16510,7 @@ msgstr ""
 msgid "Access Denied"
 msgstr ""
 
-#: templates/wpinv-payment-processing.php:6
+#: templates/wpinv-payment-processing.php:8
 #, php-format
 msgid "Your payment is processing. This page will reload automatically in 10 seconds. If it does not, click <a href=\"%s\">here</a>."
 msgstr ""
