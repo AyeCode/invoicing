@@ -793,9 +793,13 @@ function wpinv_is_invoice_viewed( $invoice ) {
  * @param int|string|object|WPInv_Invoice|WPInv_Legacy_Invoice|WP_Post $invoice Invoice id, key, transaction id, number or object.
  */
 function getpaid_maybe_mark_invoice_as_viewed( $invoice ) {
+    if ( ! is_user_logged_in() || is_array( $invoice ) ) {
+        return;
+    }
+
     $invoice = new WPInv_Invoice( $invoice );
 
-    if ( get_current_user_id() == $invoice->get_user_id() && ! $invoice->get_is_viewed() ) {
+    if ( $invoice->exists() && get_current_user_id() == $invoice->get_user_id() && ! $invoice->get_is_viewed() ) {
         $invoice->set_is_viewed( true );
         $invoice->save();
     }
