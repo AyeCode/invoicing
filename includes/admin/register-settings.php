@@ -339,6 +339,10 @@ function wpinv_settings_sanitize_tax_rates( $input ) {
         return $input;
     }
 
+	if ( empty( $_POST['wpinv_tax_rates_nonce'] ) || ! wp_verify_nonce( $_POST['wpinv_tax_rates_nonce'], 'wpinv_tax_rates' ) ) {
+		return $input;
+	}
+
     $new_rates = ! empty( $_POST['tax_rates'] ) ? wp_kses_post_deep( array_values( $_POST['tax_rates'] ) ) : array();
     $tax_rates = array();
 
