@@ -167,6 +167,7 @@ return array(
 	'WST' => __( 'Samoan Tala', 'invoicing' ),
 	'XAF' => __( 'Central African CFA Franc', 'invoicing' ),
 	'XCD' => __( 'East Caribbean Dollar', 'invoicing' ),
+	'XNO' => __( 'Nano', 'invoicing' ),
 	'XOF' => __( 'West African CFA Franc', 'invoicing' ),
 	'XPF' => __( 'CFP Franc', 'invoicing' ),
 	'YER' => __( 'Yemeni Rial', 'invoicing' ),
