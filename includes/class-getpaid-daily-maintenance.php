@@ -139,7 +139,10 @@ class GetPaid_Daily_Maintenance {
 	 *
 	 */
 	public function log_cron_run() {
-		wpinv_error_log( 'GetPaid Daily Cron', false );
+		// Only log when debugging, so normal runs do not fill the error log.
+		if ( defined( 'WP_DEBUG' ) && WP_DEBUG ) {
+			wpinv_error_log( 'GetPaid Daily Cron', false );
+		}
 
 		update_option( 'getpaid_daily_maintenance_last_run', time(), false );
 	}
