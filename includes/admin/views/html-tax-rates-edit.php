@@ -22,6 +22,8 @@ $reset_url = wp_nonce_url(
     'getpaid-nonce'
 );
 
+wp_nonce_field( 'wpinv_tax_rates', 'wpinv_tax_rates_nonce' );
+
 ?>
 <div class="table-responsive">
     <table id="wpinv_tax_rates" class="widefat fixed table">
