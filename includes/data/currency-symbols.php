@@ -168,6 +168,7 @@ return array(
 	'WST' => 'T',
 	'XAF' => 'Fr',
 	'XCD' => '&#36;',
+	'XNO' => '&#1278;',
 	'XOF' => 'Fr',
 	'XPF' => 'Fr',
 	'YER' => '&#xfdfc;',
