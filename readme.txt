@@ -146,6 +146,9 @@ Automatic updates should work seamlessly. To avoid unforeseen problems, we alway
 
 == Changelog ==
 
+= 2.8.71 - TBD =
+* Added getpaid_after_single_subscription_related_invoices hook on single subscription page - ADDED
+
 = 2.8.70 - 2026-12-09 =
 * Receipt page shows broken for overdue unpaid invoices - FIXED
 * Manually renewing a subscription did not save a transaction ID on the renewal invoice - FIXED
