@@ -132,7 +132,7 @@ class GetPaid_Metaboxes {
 		self::add_payment_form_meta_boxes( $post_type, $post );
 
 		// For invoice items.
-		self::add_item_meta_boxes( $post_type );
+		self::add_item_meta_boxes( $post_type, $post );
 
 		// For invoice discounts.
 		if ( 'wpi_discount' === $post_type ) {
@@ -159,7 +159,7 @@ class GetPaid_Metaboxes {
 	/**
 	 * Register core metaboxes.
 	 */
-	protected static function add_item_meta_boxes( $post_type ) {
+	protected static function add_item_meta_boxes( $post_type, $post = null ) {
 		if ( 'wpi_item' === $post_type ) {
 			// Item details.
 			add_meta_box( 'wpinv_item_details', __( 'Item Details', 'invoicing' ), 'GetPaid_Meta_Box_Item_Details::output', 'wpi_item', 'normal', 'high' );
@@ -174,6 +174,11 @@ class GetPaid_Metaboxes {
 
 			// Item description.
 			add_meta_box( 'postexcerpt', __( 'Item Description', 'invoicing' ), 'GetPaid_Meta_Box_Description::output', 'wpi_item', 'normal' );
+
+			// Invoices linked to the item.
+			if ( ! empty( $post ) && ! empty( $post->ID ) && 'auto-draft' !== $post->post_status ) {
+				add_meta_box( 'wpinv_item_invoices', __( 'Invoices', 'invoicing' ), 'GetPaid_Meta_Box_Item_Invoices::output', 'wpi_item', 'advanced' );
+			}
 		}
 	}
 
