@@ -50,6 +50,7 @@ abstract class GetPaid_Authorize_Net_Legacy_Gateway extends GetPaid_Payment_Gate
 				),
 				'body'    => json_encode( $post ),
 				'method'  => 'POST',
+				'timeout' => 45, // The card may be charged even if we stop waiting.
 			)
 		);
 
