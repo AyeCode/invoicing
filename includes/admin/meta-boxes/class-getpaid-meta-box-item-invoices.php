@@ -229,13 +229,20 @@ class GetPaid_Meta_Box_Item_Invoices {
 	/**
 	 * Outputs the pagination.
 	 *
-	 * @param int $paged Current page.
-	 * @param int $pages Total pages.
+	 * @param int    $paged Current page.
+	 * @param int    $pages Total pages.
+	 * @param string $page_arg Optional. Query arg used for pagination.
+	 * @param string $anchor Optional. Element ID to scroll to.
+	 * @param string $label Optional. Pagination aria label.
 	 */
-	public static function output_pagination( $paged, $pages ) {
+	public static function output_pagination( $paged, $pages, $page_arg = '', $anchor = '', $label = '' ) {
+		$page_arg = $page_arg ? $page_arg : self::PAGE_ARG;
+		$anchor   = $anchor ? $anchor : 'getpaid-item-invoices';
+		$label    = $label ? $label : __( 'Invoices pagination', 'invoicing' );
+
 		$links = paginate_links(
 			array(
-				'base'      => esc_url_raw( add_query_arg( self::PAGE_ARG, '%#%' ) ) . '#getpaid-item-invoices',
+				'base'      => esc_url_raw( add_query_arg( $page_arg, '%#%' ) ) . '#' . $anchor,
 				'format'    => '',
 				'current'   => $paged,
 				'total'     => $pages,
@@ -250,7 +257,7 @@ class GetPaid_Meta_Box_Item_Invoices {
 			return;
 		}
 
-		echo '<nav aria-label="' . esc_attr__( 'Invoices pagination', 'invoicing' ) . '"><ul class="pagination pagination-sm mb-0">';
+		echo '<nav aria-label="' . esc_attr( $label ) . '"><ul class="pagination pagination-sm mb-0">';
 
 		foreach ( $links as $link ) {
 			$is_current = strpos( $link, 'current' ) !== false;

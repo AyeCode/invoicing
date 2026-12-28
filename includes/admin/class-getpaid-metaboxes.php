@@ -178,6 +178,13 @@ class GetPaid_Metaboxes {
 			// Invoices linked to the item.
 			if ( ! empty( $post ) && ! empty( $post->ID ) && 'auto-draft' !== $post->post_status ) {
 				add_meta_box( 'wpinv_item_invoices', __( 'Invoices', 'invoicing' ), 'GetPaid_Meta_Box_Item_Invoices::output', 'wpi_item', 'advanced' );
+
+				// Subscriptions linked to the recurring item.
+				$item = new WPInv_Item( $post );
+
+				if ( $item->exists() && $item->is_recurring() ) {
+					add_meta_box( 'wpinv_item_subscriptions', __( 'Subscriptions', 'invoicing' ), 'GetPaid_Meta_Box_Item_Subscriptions::output', 'wpi_item', 'advanced' );
+				}
 			}
 		}
 	}
