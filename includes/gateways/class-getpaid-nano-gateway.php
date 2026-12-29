@@ -272,6 +272,10 @@ class GetPaid_Nano_Gateway extends GetPaid_Payment_Gateway {
 
 		$data = json_decode( wp_remote_retrieve_body( $response ), true );
 
+		if ( 'account_history' === $action && is_array( $data ) && isset( $data['error'] ) && 'Account not found' === $data['error'] ) {
+			return array( 'history' => array() ); // Not opened yet: its first payments are still receivable.
+		}
+
 		if ( 200 !== (int) wp_remote_retrieve_response_code( $response ) || ! is_array( $data ) || isset( $data['error'] ) ) {
 			return new WP_Error( 'nano_rpc', sprintf( 'Nano node: %s', isset( $data['error'] ) ? $data['error'] : wp_remote_retrieve_response_code( $response ) ) );
 		}
