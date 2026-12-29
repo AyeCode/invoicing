@@ -11,8 +11,9 @@ defined( 'ABSPATH' ) || exit;
  *
  * Payments go straight to the site's own Nano account and are read back from a Nano node: the
  * plugin never holds a key and never sends funds. Nano transfers carry no memo, so every invoice
- * is quoted its own exact amount: the total in XNO rounded up to whole millionths, plus a tag of
- * 1..999999 x 10^18 raw that no other recent Nano quote uses. The invoice is marked paid when a
+ * is quoted its own exact amount: the total in XNO rounded up to 0.001, plus a tag of 0.000001..0.000999
+ * XNO so that no other recent Nano quote asks for the same amount. Six decimals can be typed by hand and
+ * sent from an exchange, not only scanned. The invoice is marked paid when a
  * confirmed send of exactly that amount to the site's account appears after the quote was made.
  */
 class GetPaid_Nano_Gateway extends GetPaid_Payment_Gateway {
@@ -122,15 +123,15 @@ class GetPaid_Nano_Gateway extends GetPaid_Payment_Gateway {
 			return $xno;
 		}
 
-		$tag = $this->free_tag();
+		$raw = $this->free_amount( $xno );
 
-		if ( null === $tag ) {
+		if ( null === $raw ) {
 			return new WP_Error( 'nano_busy', __( 'Too many Nano payments are open right now. Please try again later.', 'invoicing' ) );
 		}
 
 		$quote = array(
 			'address' => $address,
-			'raw'     => self::quote_raw( $xno, $tag ),
+			'raw'     => $raw,
 			'created' => time(),
 		);
 
@@ -284,11 +285,12 @@ class GetPaid_Nano_Gateway extends GetPaid_Payment_Gateway {
 	}
 
 	/**
-	 * A tag no Nano quote of the last week uses, so open amounts never collide.
+	 * $xno as an amount no Nano quote of the last week asks for, or null when every tag for it is taken.
 	 *
-	 * @return int|null
+	 * @param float $xno Amount in XNO.
+	 * @return string|null Raw amount.
 	 */
-	protected function free_tag() {
+	protected function free_amount( $xno ) {
 		global $wpdb;
 
 		$used = array();
@@ -303,21 +305,18 @@ class GetPaid_Nano_Gateway extends GetPaid_Payment_Gateway {
 		foreach ( $rows as $row ) {
 			foreach ( (array) maybe_unserialize( $row ) as $quote ) {
 				if ( is_array( $quote ) && isset( $quote['raw'] ) ) {
-					$used[ self::tag_of( $quote['raw'] ) ] = true;
+					$used[ (string) $quote['raw'] ] = true;
 				}
 			}
 		}
 
-		for ( $i = 0; $i < 20; $i++ ) {
-			$tag = wp_rand( 1, 999999 );
-			if ( ! isset( $used[ $tag ] ) ) {
-				return $tag;
-			}
-		}
+		$tags = range( 1, 999 );
+		shuffle( $tags );
 
-		for ( $tag = 1; $tag <= 999999; $tag++ ) {
-			if ( ! isset( $used[ $tag ] ) ) {
-				return $tag;
+		foreach ( $tags as $tag ) {
+			$raw = self::quote_raw( $xno, $tag );
+			if ( ! isset( $used[ $raw ] ) ) {
+				return $raw;
 			}
 		}
 
@@ -632,25 +631,15 @@ class GetPaid_Nano_Gateway extends GetPaid_Payment_Gateway {
 	}
 
 	/**
-	 * $xno rounded up to whole millionths, plus the tag in the 10^18 raw place (1 XNO = 10^30 raw).
+	 * $xno rounded up to 0.001 XNO, plus the tag in millionths: at most six decimals (1 XNO = 10^30 raw).
 	 *
 	 * @param float $xno Amount in XNO.
-	 * @param int   $tag 1..999999.
+	 * @param int   $tag 1..999.
 	 * @return string Raw amount.
 	 */
 	public static function quote_raw( $xno, $tag ) {
-		$micro = max( 1, (int) ceil( round( $xno * 1000000, 6 ) ) );
-		return ( $micro * 1000000 + (int) $tag ) . str_repeat( '0', 18 );
-	}
-
-	/**
-	 * The tag of a quoted raw amount.
-	 *
-	 * @param string $raw Raw amount.
-	 * @return int
-	 */
-	public static function tag_of( $raw ) {
-		return (int) substr( str_pad( (string) $raw, 24, '0', STR_PAD_LEFT ), -24, 6 );
+		$milli = max( 1, (int) ceil( round( $xno * 1000, 6 ) ) );
+		return ( $milli * 1000 + (int) $tag ) . str_repeat( '0', 24 );
 	}
 
 	/**
