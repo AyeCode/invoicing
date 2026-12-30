@@ -177,6 +177,25 @@ class GetPaid_Meta_Box_Item_Invoices {
 						echo wp_kses_post( $formated_amount );
 					}
 				}
+
+				if ( $invoice->has_status( array( 'publish', 'wpi-processing', 'wpi-onhold', 'wpi-refunded', 'wpi-renewal' ) ) && ( $gateway_title = $invoice->get_gateway_title() ) ) {
+					$gateway_title = $invoice->get_gateway_title();
+
+					if ( $transaction_url = $invoice->get_transaction_url() ) {
+						$gateway_title = '<a href="' . esc_url( $transaction_url ) . '" target="_blank" title="' . esc_attr__( 'Open transaction link', 'invoicing' ) . '">' . $gateway_title . '</a>';
+					}
+
+					$gateway = '<br><small class="meta bsui mt-1"><span class="fs-xs text-muted fst-normal">' . wp_sprintf( _x( 'Via %s', 'Paid via gateway', 'invoicing' ), $gateway_title ) . '</span></small>';
+				} else {
+					$gateway = '';
+				}
+
+				$gateway = apply_filters( 'getpaid_admin_invoices_list_table_gateway', $gateway, $invoice );
+
+				if ( $gateway ) {
+					echo wp_kses_post( $gateway ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+				}
+
 				break;
 
 			case 'status':
