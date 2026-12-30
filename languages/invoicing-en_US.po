@@ -1,9 +1,9 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: GetPaid 2.8.70\n"
+"Project-Id-Version: GetPaid 2.8.71\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 18:45+0530\n"
-"PO-Revision-Date: 2026-12-09 18:45+0530\n"
+"POT-Creation-Date: 2026-12-30 19:47+0530\n"
+"PO-Revision-Date: 2026-12-30 19:47+0530\n"
 "Last-Translator: AyeCode Ltd\n"
 "Language-Team: AyeCode Ltd <contact@ayecode.io>\n"
 "Language: en_US\n"
@@ -28,8 +28,8 @@ msgstr ""
 #: includes/abstracts/abstract-wpinv-privacy.php:66
 #: includes/admin/class-wpinv-admin-menus.php:44
 #: includes/admin/class-wpinv-admin-menus.php:45
-#: includes/class-getpaid-daily-maintenance.php:241
-#: includes/class-getpaid-daily-maintenance.php:258
+#: includes/class-getpaid-daily-maintenance.php:244
+#: includes/class-getpaid-daily-maintenance.php:261
 #: includes/class-wpinv-privacy.php:38 includes/wpinv-general-functions.php:492
 #: widgets/getpaid.php:25
 msgid "GetPaid"
@@ -164,7 +164,7 @@ msgstr ""
 #: includes/data/admin-settings.php:421
 #: includes/data/default-payment-form.php:127
 #: includes/data/payment-form-elements.php:312
-#: includes/invoice-functions.php:1290 includes/wpinv-address-functions.php:163
+#: includes/invoice-functions.php:1294 includes/wpinv-address-functions.php:163
 msgid "VAT Number"
 msgstr ""
 
@@ -184,7 +184,7 @@ msgid "Currency"
 msgstr ""
 
 #: includes/admin/class-getpaid-admin-setup-wizard.php:138
-#: includes/admin/register-settings.php:392 includes/class-wpinv-addons.php:26
+#: includes/admin/register-settings.php:396 includes/class-wpinv-addons.php:26
 #: includes/data/admin-settings.php:287
 msgid "Payment Gateways"
 msgstr ""
@@ -492,7 +492,7 @@ msgid "User"
 msgstr ""
 
 #: includes/admin/class-getpaid-anonymization-logs.php:76
-#: includes/admin/register-settings.php:1059
+#: includes/admin/register-settings.php:1063
 msgid "Action"
 msgstr ""
 
@@ -599,7 +599,7 @@ msgstr ""
 
 #: includes/admin/class-getpaid-metaboxes.php:169
 #: includes/admin/subscriptions.php:693 includes/class-getpaid-tax.php:118
-#: includes/invoice-functions.php:976
+#: includes/invoice-functions.php:980
 #: includes/reports/class-getpaid-reports-report-earnings.php:26
 #: includes/reports/class-getpaid-reports-report.php:342
 #: includes/wpinv-dynamic-tax-labels.php:29
@@ -612,61 +612,77 @@ msgstr ""
 msgid "Item info"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:194
+#: includes/admin/class-getpaid-metaboxes.php:180
+#: includes/admin/class-wpinv-customers-table.php:325
+#: includes/class-bp-getpaid-component.php:184
+#: includes/class-getpaid-post-types.php:126
+#: includes/class-getpaid-post-types.php:128 includes/invoice-functions.php:643
+#: includes/user-functions.php:205 includes/wpinv-general-functions.php:525
+msgid "Invoices"
+msgstr ""
+
+#: includes/admin/class-getpaid-metaboxes.php:186
+#: includes/admin/class-wpinv-admin-menus.php:75
+#: includes/admin/class-wpinv-admin-menus.php:76
+#: includes/user-functions.php:211
+msgid "Subscriptions"
+msgstr ""
+
+#: includes/admin/class-getpaid-metaboxes.php:206
 #, php-format
 msgid "Resend %s"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:209
+#: includes/admin/class-getpaid-metaboxes.php:221
 #: includes/admin/subscriptions.php:147
 #: includes/wpinv-template-functions.php:855
-#: templates/subscriptions/subscription-details.php:109
+#: templates/subscriptions/subscription-details.php:111
 msgid "Related Subscriptions"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:211
+#: includes/admin/class-getpaid-metaboxes.php:223
 #: includes/admin/subscriptions.php:139
 #: templates/subscriptions/subscription-details.php:29
 msgid "Subscription Details"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:215
+#: includes/admin/class-getpaid-metaboxes.php:227
 msgid "Related Payments"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:224
+#: includes/admin/class-getpaid-metaboxes.php:236
 #: templates/emails/invoice-details.php:26
 #, php-format
 msgid "%s Details"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:233
+#: includes/admin/class-getpaid-metaboxes.php:245
 msgid "Payment Meta"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:236
+#: includes/admin/class-getpaid-metaboxes.php:248
 #: templates/emails/wpinv-email-billing-details.php:9
 msgid "Billing Details"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:243
+#: includes/admin/class-getpaid-metaboxes.php:255
 #: templates/emails/invoice-items.php:22 templates/invoice/line-items.php:14
 #, php-format
 msgid "%s Items"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:257
+#: includes/admin/class-getpaid-metaboxes.php:269
 #, php-format
 msgid "%s Notes"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:268
+#: includes/admin/class-getpaid-metaboxes.php:280
 #: includes/data/payment-form-elements.php:196
 #: templates/payment-forms/elements/address.php:81
 msgid "Shipping Address"
 msgstr ""
 
-#: includes/admin/class-getpaid-metaboxes.php:273
+#: includes/admin/class-getpaid-metaboxes.php:285
 msgid "Payment Form Details"
 msgstr ""
 
@@ -765,6 +781,7 @@ msgid "Send to Customer"
 msgstr ""
 
 #: includes/admin/class-getpaid-post-types-admin.php:243
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-invoices.php:50
 #: includes/admin/subscriptions.php:546
 #: includes/class-getpaid-post-types.php:127 includes/invoice-functions.php:81
 #: includes/invoice-functions.php:556 widgets/invoice.php:39
@@ -774,11 +791,14 @@ msgstr ""
 #: includes/admin/class-getpaid-post-types-admin.php:244
 #: includes/admin/class-wpinv-customers-table.php:312
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-address.php:110
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-invoices.php:51
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-subscriptions.php:52
 #: includes/admin/subscriptions.php:207
 msgid "Customer"
 msgstr ""
 
 #: includes/admin/class-getpaid-post-types-admin.php:245
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-invoices.php:52
 msgid "Created"
 msgstr ""
 
@@ -792,7 +812,9 @@ msgstr ""
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-items.php:625
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-items.php:766
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-items.php:808
-#: includes/admin/subscriptions.php:208 includes/invoice-functions.php:928
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-invoices.php:53
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-subscriptions.php:53
+#: includes/admin/subscriptions.php:208 includes/invoice-functions.php:932
 #: widgets/subscriptions.php:135
 msgid "Amount"
 msgstr ""
@@ -804,6 +826,8 @@ msgstr ""
 
 #: includes/admin/class-getpaid-post-types-admin.php:249
 #: includes/admin/class-wpinv-subscriptions-list-table.php:461
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-invoices.php:54
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-subscriptions.php:57
 #: includes/admin/subscriptions.php:215 includes/admin/subscriptions.php:549
 #: includes/admin/subscriptions.php:869 includes/invoice-functions.php:575
 #: includes/reports/class-getpaid-reports-export.php:158
@@ -841,10 +865,14 @@ msgid "Due %s"
 msgstr ""
 
 #: includes/admin/class-getpaid-post-types-admin.php:372
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-invoices.php:131
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-subscriptions.php:142
 msgid "View Invoice Details"
 msgstr ""
 
 #: includes/admin/class-getpaid-post-types-admin.php:387
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-invoices.php:144
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-subscriptions.php:154
 msgid "View Customer Details"
 msgstr ""
 
@@ -899,6 +927,7 @@ msgstr ""
 #: includes/admin/class-wpinv-subscriptions-list-table.php:457
 #: includes/admin/meta-boxes/class-getpaid-meta-box-discount-details.php:284
 #: includes/admin/meta-boxes/class-getpaid-meta-box-discount-details.php:293
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-subscriptions.php:54
 #: includes/admin/subscriptions.php:209 includes/admin/subscriptions.php:333
 #: includes/admin/subscriptions.php:865
 msgid "Start Date"
@@ -913,7 +942,7 @@ msgstr ""
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-items.php:621
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-items.php:767
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-items.php:809
-#: includes/admin/subscriptions.php:692 includes/invoice-functions.php:904
+#: includes/admin/subscriptions.php:692 includes/invoice-functions.php:908
 #: templates/payment-forms/cart.php:15
 msgid "Price"
 msgstr ""
@@ -986,12 +1015,6 @@ msgstr ""
 msgid "Customers"
 msgstr ""
 
-#: includes/admin/class-wpinv-admin-menus.php:75
-#: includes/admin/class-wpinv-admin-menus.php:76
-#: includes/user-functions.php:211
-msgid "Subscriptions"
-msgstr ""
-
 #: includes/admin/class-wpinv-admin-menus.php:98
 #: includes/reports/class-getpaid-reports.php:87
 msgid "Export"
@@ -1050,14 +1073,6 @@ msgstr ""
 msgid "Total Spend"
 msgstr ""
 
-#: includes/admin/class-wpinv-customers-table.php:325
-#: includes/class-bp-getpaid-component.php:184
-#: includes/class-getpaid-post-types.php:126
-#: includes/class-getpaid-post-types.php:128 includes/invoice-functions.php:643
-#: includes/user-functions.php:205 includes/wpinv-general-functions.php:525
-msgid "Invoices"
-msgstr ""
-
 #: includes/admin/class-wpinv-customers-table.php:326
 msgid "Date created"
 msgstr ""
@@ -1073,6 +1088,7 @@ msgid "On: %s"
 msgstr ""
 
 #: includes/admin/class-wpinv-subscriptions-list-table.php:247
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-subscriptions.php:158
 #: includes/admin/subscriptions.php:276
 msgid "(Missing User)"
 msgstr ""
@@ -1084,6 +1100,7 @@ msgid "%1$s#%2$s%3$s for %4$s"
 msgstr ""
 
 #: includes/admin/class-wpinv-subscriptions-list-table.php:273
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-subscriptions.php:133
 msgid "View Subscription"
 msgstr ""
 
@@ -1098,6 +1115,7 @@ msgstr ""
 
 #: includes/admin/class-wpinv-subscriptions-list-table.php:342
 #: includes/admin/class-wpinv-subscriptions-list-table.php:349
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-subscriptions.php:175
 #, php-format
 msgid "Via %s"
 msgstr ""
@@ -1108,17 +1126,20 @@ msgid "Item #%s"
 msgstr ""
 
 #: includes/admin/class-wpinv-subscriptions-list-table.php:456
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-subscriptions.php:51
 #: includes/admin/subscriptions.php:206 includes/admin/subscriptions.php:864
 #: widgets/subscriptions.php:134
 msgid "Subscription"
 msgstr ""
 
 #: includes/admin/class-wpinv-subscriptions-list-table.php:458
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-subscriptions.php:55
 #: includes/admin/subscriptions.php:210 includes/admin/subscriptions.php:866
 msgid "Next Payment"
 msgstr ""
 
 #: includes/admin/class-wpinv-subscriptions-list-table.php:459
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-subscriptions.php:56
 #: includes/admin/subscriptions.php:867 widgets/subscriptions.php:290
 msgid "Payments"
 msgstr ""
@@ -1387,7 +1408,7 @@ msgstr ""
 
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-address.php:62
 #: includes/admin/views/html-tax-rate-edit.php:27
-#: includes/admin/views/html-tax-rates-edit.php:34
+#: includes/admin/views/html-tax-rates-edit.php:36
 #: includes/data/default-payment-form.php:77
 #: includes/data/payment-form-elements.php:246
 #: includes/wpinv-address-functions.php:157
@@ -1399,7 +1420,7 @@ msgid "Choose a country"
 msgstr ""
 
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-address.php:69
-#: includes/admin/views/html-tax-rates-edit.php:39
+#: includes/admin/views/html-tax-rates-edit.php:41
 #: includes/class-wpinv-ajax.php:1061 includes/class-wpinv-ajax.php:1063
 #: includes/class-wpinv-ajax.php:1075
 #: includes/class-wpinv-privacy-exporters.php:131
@@ -1453,7 +1474,7 @@ msgstr ""
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-items.php:716
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-items.php:771
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-items.php:813
-#: includes/invoice-functions.php:906
+#: includes/invoice-functions.php:910
 msgid "Quantity"
 msgstr ""
 
@@ -1462,7 +1483,7 @@ msgstr ""
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-items.php:574
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-items.php:618
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-items.php:717
-#: includes/invoice-functions.php:916
+#: includes/invoice-functions.php:920
 msgid "Hours"
 msgstr ""
 
@@ -1579,21 +1600,21 @@ msgstr ""
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-items.php:714
 #: includes/admin/subscriptions.php:212 includes/admin/subscriptions.php:691
 #: includes/gateways/class-getpaid-paypal-gateway.php:326
-#: includes/invoice-functions.php:903 templates/payment-forms/cart.php:14
+#: includes/invoice-functions.php:907 templates/payment-forms/cart.php:14
 #: widgets/subscriptions.php:291
 msgid "Item"
 msgstr ""
 
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-items.php:30
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-items.php:622
-#: includes/invoice-functions.php:932
+#: includes/invoice-functions.php:936
 msgid "Rate"
 msgstr ""
 
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-items.php:37
 #: includes/admin/meta-boxes/class-getpaid-meta-box-invoice-items.php:626
 #: includes/admin/subscriptions.php:550 includes/invoice-functions.php:580
-#: includes/invoice-functions.php:979
+#: includes/invoice-functions.php:983
 #: templates/payment-forms/cart-totals.php:20
 msgid "Total"
 msgstr ""
@@ -1952,6 +1973,72 @@ msgstr ""
 msgid "Fee: Like Registration Fee, Sign up Fee etc"
 msgstr ""
 
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-invoices.php:73
+msgid "No invoices found for this item."
+msgstr ""
+
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-invoices.php:104
+#, php-format
+msgid "%d invoice"
+msgid_plural "%d invoices"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-invoices.php:241
+msgid "Invoices pagination"
+msgstr ""
+
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-subscriptions.php:76
+msgid "No subscriptions found for this item."
+msgstr ""
+
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-subscriptions.php:107
+#, php-format
+msgid "%d subscription"
+msgid_plural "%d subscriptions"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-subscriptions.php:113
+msgid "Subscriptions pagination"
+msgstr ""
+
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-subscriptions.php:225
+#, php-format
+msgctxt "Cancelled subscription end date"
+msgid "Ends: %s"
+msgstr ""
+
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-subscriptions.php:225
+#, php-format
+msgctxt "Cancelled subscription end date"
+msgid "Ended: %s"
+msgstr ""
+
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-subscriptions.php:230
+#, php-format
+msgctxt "Subscription expired date"
+msgid "Expired: %s"
+msgstr ""
+
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-subscriptions.php:236
+#, php-format
+msgctxt "Subscription completed date"
+msgid "Completed: %s"
+msgstr ""
+
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-subscriptions.php:242
+#, php-format
+msgctxt "Failing subscription payment due date"
+msgid "Payment due: %s"
+msgstr ""
+
+#: includes/admin/meta-boxes/class-getpaid-meta-box-item-subscriptions.php:247
+#, php-format
+msgctxt "Subscription trial end date"
+msgid "Trial ends: %s"
+msgstr ""
+
 #: includes/admin/meta-boxes/class-getpaid-meta-box-item-variations.php:39
 msgid "Remove this variation?"
 msgstr ""
@@ -2085,336 +2172,336 @@ msgstr ""
 msgid "Settings updated."
 msgstr ""
 
-#: includes/admin/register-settings.php:391
+#: includes/admin/register-settings.php:395
 msgid "General"
 msgstr ""
 
-#: includes/admin/register-settings.php:393
+#: includes/admin/register-settings.php:397
 #: includes/wpinv-general-functions.php:522
 msgid "Taxes"
 msgstr ""
 
-#: includes/admin/register-settings.php:394
+#: includes/admin/register-settings.php:398
 msgid "Emails"
 msgstr ""
 
-#: includes/admin/register-settings.php:397
+#: includes/admin/register-settings.php:401
 msgid "Integrations"
 msgstr ""
 
-#: includes/admin/register-settings.php:400
+#: includes/admin/register-settings.php:404
 msgid "Privacy"
 msgstr ""
 
-#: includes/admin/register-settings.php:401
+#: includes/admin/register-settings.php:405
 msgid "Misc"
 msgstr ""
 
-#: includes/admin/register-settings.php:402
+#: includes/admin/register-settings.php:406
 msgid "Tools"
 msgstr ""
 
-#: includes/admin/register-settings.php:429
+#: includes/admin/register-settings.php:433
 msgid "General Settings"
 msgstr ""
 
-#: includes/admin/register-settings.php:430
+#: includes/admin/register-settings.php:434
 #: includes/data/admin-settings.php:117
 msgid "Page Settings"
 msgstr ""
 
-#: includes/admin/register-settings.php:431
+#: includes/admin/register-settings.php:435
 #: includes/data/admin-settings.php:198
 msgid "Currency Settings"
 msgstr ""
 
-#: includes/admin/register-settings.php:432
+#: includes/admin/register-settings.php:436
 msgid "Label Texts"
 msgstr ""
 
-#: includes/admin/register-settings.php:438
+#: includes/admin/register-settings.php:442
 #: includes/data/admin-settings.php:281
 msgid "Gateway Settings"
 msgstr ""
 
-#: includes/admin/register-settings.php:444
+#: includes/admin/register-settings.php:448
 #: includes/data/admin-settings.php:312
 msgid "Tax Settings"
 msgstr ""
 
-#: includes/admin/register-settings.php:445
+#: includes/admin/register-settings.php:449
 #: includes/data/admin-settings.php:394
 msgid "Tax Rules"
 msgstr ""
 
-#: includes/admin/register-settings.php:446
+#: includes/admin/register-settings.php:450
 #: includes/data/admin-settings.php:403
 msgid "Tax Rates"
 msgstr ""
 
-#: includes/admin/register-settings.php:447
+#: includes/admin/register-settings.php:451
 msgid "EU VAT Settings"
 msgstr ""
 
-#: includes/admin/register-settings.php:453
+#: includes/admin/register-settings.php:457
 msgid "Email Settings"
 msgstr ""
 
-#: includes/admin/register-settings.php:462
+#: includes/admin/register-settings.php:466
 msgid "Privacy policy"
 msgstr ""
 
-#: includes/admin/register-settings.php:468
+#: includes/admin/register-settings.php:472
 msgid "Miscellaneous"
 msgstr ""
 
-#: includes/admin/register-settings.php:469
+#: includes/admin/register-settings.php:473
 #: includes/data/admin-settings.php:704
 msgid "Custom CSS"
 msgstr ""
 
-#: includes/admin/register-settings.php:475
+#: includes/admin/register-settings.php:479
 #: includes/data/admin-settings.php:725
 msgid "Diagnostic Tools"
 msgstr ""
 
-#: includes/admin/register-settings.php:853
+#: includes/admin/register-settings.php:857
 #, php-format
 msgid "The callback function used for the %s setting is missing."
 msgstr ""
 
-#: includes/admin/register-settings.php:878
+#: includes/admin/register-settings.php:882
 msgid "Edit Page"
 msgstr ""
 
-#: includes/admin/register-settings.php:882
+#: includes/admin/register-settings.php:886
 msgid "View Default Content"
 msgstr ""
 
-#: includes/admin/register-settings.php:885
+#: includes/admin/register-settings.php:889
 msgid "Original Content"
 msgstr ""
 
-#: includes/admin/register-settings.php:887
+#: includes/admin/register-settings.php:891
 msgid "Current Content"
 msgstr ""
 
-#: includes/admin/register-settings.php:959
+#: includes/admin/register-settings.php:963
 #: includes/data/payment-form-elements.php:181
 msgid "Upload File"
 msgstr ""
 
-#: includes/admin/register-settings.php:1057
+#: includes/admin/register-settings.php:1061
 msgid "Tool"
 msgstr ""
 
-#: includes/admin/register-settings.php:1058
+#: includes/admin/register-settings.php:1062
 #: includes/class-wpinv-privacy-exporters.php:143
 msgid "Description"
 msgstr ""
 
-#: includes/admin/register-settings.php:1065
+#: includes/admin/register-settings.php:1069
 msgid "Check Pages"
 msgstr ""
 
-#: includes/admin/register-settings.php:1067
+#: includes/admin/register-settings.php:1071
 msgid "Creates any missing GetPaid pages."
 msgstr ""
 
-#: includes/admin/register-settings.php:1080
-#: includes/admin/register-settings.php:1099
-#: includes/admin/register-settings.php:1118
-#: includes/admin/register-settings.php:1137
-#: includes/admin/register-settings.php:1157
-#: includes/admin/register-settings.php:1167
+#: includes/admin/register-settings.php:1084
+#: includes/admin/register-settings.php:1103
+#: includes/admin/register-settings.php:1122
+#: includes/admin/register-settings.php:1141
+#: includes/admin/register-settings.php:1161
+#: includes/admin/register-settings.php:1171
 msgid "Run"
 msgstr ""
 
-#: includes/admin/register-settings.php:1084
+#: includes/admin/register-settings.php:1088
 msgid "Refresh Permalinks"
 msgstr ""
 
-#: includes/admin/register-settings.php:1086
+#: includes/admin/register-settings.php:1090
 msgid "Might fix the page not found error when viewing an invoice."
 msgstr ""
 
-#: includes/admin/register-settings.php:1103
+#: includes/admin/register-settings.php:1107
 msgid "Repair Database Tables"
 msgstr ""
 
-#: includes/admin/register-settings.php:1105
+#: includes/admin/register-settings.php:1109
 msgid "Run this tool to create any missing database tables."
 msgstr ""
 
-#: includes/admin/register-settings.php:1122
+#: includes/admin/register-settings.php:1126
 msgid "Migrate old invoices"
 msgstr ""
 
-#: includes/admin/register-settings.php:1124
+#: includes/admin/register-settings.php:1128
 msgid ""
 "If your old invoices were not migrated after updating from Invoicing to "
 "GetPaid, you can use this tool to migrate them."
 msgstr ""
 
-#: includes/admin/register-settings.php:1142
+#: includes/admin/register-settings.php:1146
 msgid "Recalculate Discounts"
 msgstr ""
 
-#: includes/admin/register-settings.php:1144
+#: includes/admin/register-settings.php:1148
 msgid ""
 "Recalculate discounts for existing invoices that have discount codes but are "
 "not discounted."
 msgstr ""
 
-#: includes/admin/register-settings.php:1162
+#: includes/admin/register-settings.php:1166
 msgid "Database Text Translation"
 msgstr ""
 
-#: includes/admin/register-settings.php:1164
+#: includes/admin/register-settings.php:1168
 msgid ""
 "This tool will collect any strings stored in the database and put them in "
 "the file db-language.php, so those strings can be used to translate by "
 "translation tools."
 msgstr ""
 
-#: includes/admin/register-settings.php:1172
+#: includes/admin/register-settings.php:1176
 msgid "Set-up Wizard"
 msgstr ""
 
-#: includes/admin/register-settings.php:1174
+#: includes/admin/register-settings.php:1178
 msgid "Launch the quick set-up wizard."
 msgstr ""
 
-#: includes/admin/register-settings.php:1181
+#: includes/admin/register-settings.php:1185
 msgid "Launch"
 msgstr ""
 
-#: includes/admin/register-settings.php:1233
+#: includes/admin/register-settings.php:1237
 msgid "Site Title"
 msgstr ""
 
-#: includes/admin/register-settings.php:1234
+#: includes/admin/register-settings.php:1238
 msgid "Customer's full name"
 msgstr ""
 
-#: includes/admin/register-settings.php:1235
+#: includes/admin/register-settings.php:1239
 msgid "Customer's first name"
 msgstr ""
 
-#: includes/admin/register-settings.php:1236
+#: includes/admin/register-settings.php:1240
 msgid "Customer's last name"
 msgstr ""
 
-#: includes/admin/register-settings.php:1237
+#: includes/admin/register-settings.php:1241
 msgid "Customer's email address"
 msgstr ""
 
-#: includes/admin/register-settings.php:1238
+#: includes/admin/register-settings.php:1242
 msgid "The invoice number"
 msgstr ""
 
-#: includes/admin/register-settings.php:1239
+#: includes/admin/register-settings.php:1243
 msgid "The invoice currency"
 msgstr ""
 
-#: includes/admin/register-settings.php:1240
+#: includes/admin/register-settings.php:1244
 msgid "The invoice total"
 msgstr ""
 
-#: includes/admin/register-settings.php:1241
+#: includes/admin/register-settings.php:1245
 msgid "The invoice link"
 msgstr ""
 
-#: includes/admin/register-settings.php:1242
+#: includes/admin/register-settings.php:1246
 msgid "The payment link"
 msgstr ""
 
-#: includes/admin/register-settings.php:1243
+#: includes/admin/register-settings.php:1247
 msgid "The receipt link"
 msgstr ""
 
-#: includes/admin/register-settings.php:1244
+#: includes/admin/register-settings.php:1248
 msgid "The date the invoice was created"
 msgstr ""
 
-#: includes/admin/register-settings.php:1245
+#: includes/admin/register-settings.php:1249
 msgid "The date the invoice is due"
 msgstr ""
 
-#: includes/admin/register-settings.php:1246
+#: includes/admin/register-settings.php:1250
 msgid "Today's date"
 msgstr ""
 
-#: includes/admin/register-settings.php:1247
+#: includes/admin/register-settings.php:1251
 msgid ""
 "If due date of invoice is past, displays \"was\" otherwise displays \"is\""
 msgstr ""
 
-#: includes/admin/register-settings.php:1248
+#: includes/admin/register-settings.php:1252
 msgid "Invoices/quotes singular name. Ex: Invoice/Quote"
 msgstr ""
 
-#: includes/admin/register-settings.php:1249
+#: includes/admin/register-settings.php:1253
 msgid "Invoices/quotes singular name in small letters. Ex: invoice/quote"
 msgstr ""
 
-#: includes/admin/register-settings.php:1250
+#: includes/admin/register-settings.php:1254
 msgid "The description of the invoice"
 msgstr ""
 
-#: includes/admin/register-settings.php:1257
+#: includes/admin/register-settings.php:1261
 msgid "The next renewal date of the subscription"
 msgstr ""
 
-#: includes/admin/register-settings.php:1258
+#: includes/admin/register-settings.php:1262
 msgid "The subscription's creation date"
 msgstr ""
 
-#: includes/admin/register-settings.php:1259
+#: includes/admin/register-settings.php:1263
 msgid "The subscription's status"
 msgstr ""
 
-#: includes/admin/register-settings.php:1260
+#: includes/admin/register-settings.php:1264
 msgid "The subscription's remote profile id"
 msgstr ""
 
-#: includes/admin/register-settings.php:1261
+#: includes/admin/register-settings.php:1265
 msgid "The subscription's id"
 msgstr ""
 
-#: includes/admin/register-settings.php:1262
+#: includes/admin/register-settings.php:1266
 msgid "The renewal amount of the subscription"
 msgstr ""
 
-#: includes/admin/register-settings.php:1263
+#: includes/admin/register-settings.php:1267
 msgid "The initial amount of the subscription"
 msgstr ""
 
-#: includes/admin/register-settings.php:1264
+#: includes/admin/register-settings.php:1268
 msgid "The recurring period of the subscription (e.g 1 year)"
 msgstr ""
 
-#: includes/admin/register-settings.php:1265
+#: includes/admin/register-settings.php:1269
 msgid "The maximum number of times the subscription can be renewed"
 msgstr ""
 
-#: includes/admin/register-settings.php:1266
+#: includes/admin/register-settings.php:1270
 msgid "The URL to manage a subscription"
 msgstr ""
 
-#: includes/admin/register-settings.php:1267
+#: includes/admin/register-settings.php:1271
 msgid "The name of the recurring item"
 msgstr ""
 
-#: includes/admin/register-settings.php:1290
+#: includes/admin/register-settings.php:1294
 msgid "View available merge tags."
 msgstr ""
 
-#: includes/admin/register-settings.php:1293
+#: includes/admin/register-settings.php:1297
 msgid "The content of the email (Merge Tags and HTML are allowed)."
 msgstr ""
 
-#: includes/admin/register-settings.php:1298
+#: includes/admin/register-settings.php:1302
 msgid ""
 "The following wildcards can be used in email subjects, heading and content:"
 msgstr ""
@@ -2460,7 +2547,7 @@ msgstr ""
 
 #: includes/admin/subscriptions.php:213
 #: includes/admin/views/html-gateways-edit.php:21
-#: includes/invoice-functions.php:1278
+#: includes/invoice-functions.php:1282
 msgid "Payment Method"
 msgstr ""
 
@@ -2472,7 +2559,7 @@ msgstr ""
 msgid "End Date"
 msgstr ""
 
-#: includes/admin/subscriptions.php:362 includes/invoice-functions.php:1352
+#: includes/admin/subscriptions.php:362 includes/invoice-functions.php:1356
 msgid "Renews On"
 msgstr ""
 
@@ -2536,14 +2623,14 @@ msgid "Initial Invoice"
 msgstr ""
 
 #: includes/admin/subscriptions.php:694
-#: includes/class-getpaid-post-types.php:183 includes/invoice-functions.php:978
+#: includes/class-getpaid-post-types.php:183 includes/invoice-functions.php:982
 #: includes/reports/class-getpaid-reports-report-earnings.php:24
 #: includes/wpinv-subscription.php:1121
 #: templates/payment-forms/cart-totals.php:19
 msgid "Discount"
 msgstr ""
 
-#: includes/admin/subscriptions.php:696 includes/invoice-functions.php:974
+#: includes/admin/subscriptions.php:696 includes/invoice-functions.php:978
 #: templates/payment-forms/cart-totals.php:16
 #: templates/payment-forms/cart.php:17
 msgid "Subtotal"
@@ -2590,7 +2677,7 @@ msgid "Reduced Rate"
 msgstr ""
 
 #: includes/admin/views/html-tax-rate-edit.php:62
-#: includes/admin/views/html-tax-rates-edit.php:54
+#: includes/admin/views/html-tax-rates-edit.php:56
 msgid "Tax Name"
 msgstr ""
 
@@ -2613,51 +2700,51 @@ msgstr ""
 msgid "VAT"
 msgstr ""
 
-#: includes/admin/views/html-tax-rates-edit.php:28
+#: includes/admin/views/html-tax-rates-edit.php:30
 #: includes/data/admin-settings.php:404
 msgid "Enter tax rates for specific regions."
 msgstr ""
 
-#: includes/admin/views/html-tax-rates-edit.php:35
+#: includes/admin/views/html-tax-rates-edit.php:37
 msgid "Optionally limit this tax rate to a specific country."
 msgstr ""
 
-#: includes/admin/views/html-tax-rates-edit.php:40
+#: includes/admin/views/html-tax-rates-edit.php:42
 msgid ""
 "Separate state codes using a comma or leave blank to apply country wide."
 msgstr ""
 
-#: includes/admin/views/html-tax-rates-edit.php:44
+#: includes/admin/views/html-tax-rates-edit.php:46
 msgid "Standard Rate %"
 msgstr ""
 
-#: includes/admin/views/html-tax-rates-edit.php:45
+#: includes/admin/views/html-tax-rates-edit.php:47
 msgid ""
 "The tax rate (percentage) to charge on items that use the \"Standard rate\" "
 "tax class."
 msgstr ""
 
-#: includes/admin/views/html-tax-rates-edit.php:49
+#: includes/admin/views/html-tax-rates-edit.php:51
 msgid "Reduced Rate %"
 msgstr ""
 
-#: includes/admin/views/html-tax-rates-edit.php:50
+#: includes/admin/views/html-tax-rates-edit.php:52
 msgid ""
 "The tax rate (percentage) to charge on items that use the \"Reduced rate\" "
 "tax class."
 msgstr ""
 
-#: includes/admin/views/html-tax-rates-edit.php:55
+#: includes/admin/views/html-tax-rates-edit.php:57
 msgid "The name of this tax, e.g VAT."
 msgstr ""
 
-#: includes/admin/views/html-tax-rates-edit.php:71
-#: includes/admin/views/html-tax-rates-edit.php:72
+#: includes/admin/views/html-tax-rates-edit.php:73
+#: includes/admin/views/html-tax-rates-edit.php:74
 msgid "Add Tax Rate"
 msgstr ""
 
-#: includes/admin/views/html-tax-rates-edit.php:75
-#: includes/admin/views/html-tax-rates-edit.php:76
+#: includes/admin/views/html-tax-rates-edit.php:77
+#: includes/admin/views/html-tax-rates-edit.php:78
 msgid "Reset Tax Rates"
 msgstr ""
 
@@ -3357,55 +3444,55 @@ msgctxt "BuddyPress my account payments sub nav"
 msgid "Billing"
 msgstr ""
 
-#: includes/class-getpaid-daily-maintenance.php:200
+#: includes/class-getpaid-daily-maintenance.php:203
 msgid "GetPaid daily job"
 msgstr ""
 
-#: includes/class-getpaid-daily-maintenance.php:225
+#: includes/class-getpaid-daily-maintenance.php:228
 msgid "Expiring subscriptions that were not renewed"
 msgstr ""
 
-#: includes/class-getpaid-daily-maintenance.php:226
+#: includes/class-getpaid-daily-maintenance.php:229
 msgid "Subscription renewal reminders"
 msgstr ""
 
-#: includes/class-getpaid-daily-maintenance.php:227
+#: includes/class-getpaid-daily-maintenance.php:230
 msgid "Overdue invoice reminders"
 msgstr ""
 
-#: includes/class-getpaid-daily-maintenance.php:228
+#: includes/class-getpaid-daily-maintenance.php:231
 msgid "Data retention cleanup"
 msgstr ""
 
-#: includes/class-getpaid-daily-maintenance.php:238
+#: includes/class-getpaid-daily-maintenance.php:241
 msgid "The GetPaid daily job is running"
 msgstr ""
 
-#: includes/class-getpaid-daily-maintenance.php:244
+#: includes/class-getpaid-daily-maintenance.php:247
 msgid "GetPaid runs a job once a day through WP-Cron. These depend on it:"
 msgstr ""
 
-#: includes/class-getpaid-daily-maintenance.php:256
+#: includes/class-getpaid-daily-maintenance.php:259
 msgid "The GetPaid daily job is not running"
 msgstr ""
 
-#: includes/class-getpaid-daily-maintenance.php:263
+#: includes/class-getpaid-daily-maintenance.php:266
 msgid ""
 "The GetPaid daily job has not run on this site yet, or is not scheduled."
 msgstr ""
 
-#: includes/class-getpaid-daily-maintenance.php:267
+#: includes/class-getpaid-daily-maintenance.php:270
 #, php-format
 msgid "The GetPaid daily job last ran %s ago."
 msgstr ""
 
-#: includes/class-getpaid-daily-maintenance.php:272
+#: includes/class-getpaid-daily-maintenance.php:275
 msgid ""
 "This usually means WP-Cron is not running on this site. Until it runs again, "
 "these do not happen:"
 msgstr ""
 
-#: includes/class-getpaid-daily-maintenance.php:273
+#: includes/class-getpaid-daily-maintenance.php:276
 msgid ""
 "Ask your host to check that WP-Cron (wp-cron.php) is being called, or set up "
 "a real cron job for it."
@@ -4202,7 +4289,7 @@ msgid "Created Date"
 msgstr ""
 
 #: includes/class-wpinv-privacy-exporters.php:83
-#: includes/invoice-functions.php:1286
+#: includes/invoice-functions.php:1290
 msgid "Due Date"
 msgstr ""
 
@@ -6758,22 +6845,26 @@ msgid "East Caribbean Dollar"
 msgstr ""
 
 #: includes/data/currencies.php:170
-msgid "West African CFA Franc"
+msgid "Nano"
 msgstr ""
 
 #: includes/data/currencies.php:171
-msgid "CFP Franc"
+msgid "West African CFA Franc"
 msgstr ""
 
 #: includes/data/currencies.php:172
-msgid "Yemeni Rial"
+msgid "CFP Franc"
 msgstr ""
 
 #: includes/data/currencies.php:173
-msgid "South African Rand"
+msgid "Yemeni Rial"
 msgstr ""
 
 #: includes/data/currencies.php:174
+msgid "South African Rand"
+msgstr ""
+
+#: includes/data/currencies.php:175
 msgid "Zambian Kwacha"
 msgstr ""
 
@@ -14782,73 +14873,73 @@ msgstr ""
 msgid "No %s found."
 msgstr ""
 
-#: includes/invoice-functions.php:876
+#: includes/invoice-functions.php:880
 msgid "VAT was reverse charged"
 msgstr ""
 
-#: includes/invoice-functions.php:905
+#: includes/invoice-functions.php:909
 msgid "Tax Rate"
 msgstr ""
 
-#: includes/invoice-functions.php:907
+#: includes/invoice-functions.php:911
 msgid "Item Subtotal"
 msgstr ""
 
-#: includes/invoice-functions.php:975
+#: includes/invoice-functions.php:979
 #: templates/payment-forms-admin/edit/address.php:88
 msgid "Shipping"
 msgstr ""
 
-#: includes/invoice-functions.php:977 includes/wpinv-item-functions.php:215
+#: includes/invoice-functions.php:981 includes/wpinv-item-functions.php:215
 #: templates/emails/fee-item.php:37 templates/invoice/fee-item.php:38
 #: templates/payment-forms/cart-totals.php:18
 msgid "Fee"
 msgstr ""
 
-#: includes/invoice-functions.php:1040
+#: includes/invoice-functions.php:1044
 #, php-format
 msgid "%1$s created with the status \"%2$s\"."
 msgstr ""
 
-#: includes/invoice-functions.php:1254
+#: includes/invoice-functions.php:1258
 #: includes/wpinv-dynamic-tax-labels.php:151
 #: includes/wpinv-dynamic-tax-labels.php:180
 #, php-format
 msgid "%s Number"
 msgstr ""
 
-#: includes/invoice-functions.php:1261
+#: includes/invoice-functions.php:1265
 #, php-format
 msgid "%s Status"
 msgstr ""
 
-#: includes/invoice-functions.php:1268
+#: includes/invoice-functions.php:1272
 #, php-format
 msgid "%s Date"
 msgstr ""
 
-#: includes/invoice-functions.php:1274
+#: includes/invoice-functions.php:1278
 msgid "Paid On"
 msgstr ""
 
-#: includes/invoice-functions.php:1282
+#: includes/invoice-functions.php:1286
 msgid "Transaction ID"
 msgstr ""
 
-#: includes/invoice-functions.php:1338
+#: includes/invoice-functions.php:1342
 #, php-format
 msgid "Parent %s"
 msgstr ""
 
-#: includes/invoice-functions.php:1357
+#: includes/invoice-functions.php:1361
 msgid "(View Subscription)"
 msgstr ""
 
-#: includes/invoice-functions.php:1365
+#: includes/invoice-functions.php:1369
 msgid "Recurring Amount"
 msgstr ""
 
-#: includes/invoice-functions.php:1374
+#: includes/invoice-functions.php:1378
 msgid "Total Amount"
 msgstr ""
 
@@ -16867,15 +16958,15 @@ msgctxt "Subscription trial period. (e.g.: 1 month trial)"
 msgid "( %1$s trial )"
 msgstr ""
 
-#: templates/subscriptions/subscription-details.php:119
+#: templates/subscriptions/subscription-details.php:121
 msgid "Are you sure you want to cancel this subscription?"
 msgstr ""
 
-#: templates/subscriptions/subscription-details.php:120
+#: templates/subscriptions/subscription-details.php:122
 msgid "Cancel Subscription"
 msgstr ""
 
-#: templates/subscriptions/subscription-details.php:141
+#: templates/subscriptions/subscription-details.php:143
 msgid "Back to Subscriptions"
 msgstr ""
 

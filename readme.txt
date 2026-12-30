@@ -146,7 +146,7 @@ Automatic updates should work seamlessly. To avoid unforeseen problems, we alway
 
 == Changelog ==
 
-= 2.8.71 - TBD =
+= 2.8.71 - 2026-12-30 =
 * Added getpaid_after_single_subscription_related_invoices hook on single subscription page - ADDED
 * Invoices meta box on item edit page to list the invoices linked to the item - ADDED
 * Subscriptions meta box on recurring item edit page to list the subscriptions linked to the item - ADDED
