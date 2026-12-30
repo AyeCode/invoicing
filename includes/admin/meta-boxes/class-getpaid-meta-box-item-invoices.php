@@ -262,7 +262,7 @@ class GetPaid_Meta_Box_Item_Invoices {
 		foreach ( $links as $link ) {
 			$is_current = strpos( $link, 'current' ) !== false;
 			$is_dots    = strpos( $link, 'dots' ) !== false;
-			$link       = str_replace( 'page-numbers', 'page-link', $link );
+			$link       = str_replace( 'page-numbers', $is_current ? 'page-link active' : 'page-link', $link );
 
 			echo '<li class="page-item' . ( $is_current ? ' active' : '' ) . ( $is_dots ? ' disabled' : '' ) . '">' . wp_kses_post( $link ) . '</li>';
 		}
