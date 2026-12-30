@@ -179,8 +179,6 @@ class GetPaid_Meta_Box_Item_Invoices {
 				}
 
 				if ( $invoice->has_status( array( 'publish', 'wpi-processing', 'wpi-onhold', 'wpi-refunded', 'wpi-renewal' ) ) && ( $gateway_title = $invoice->get_gateway_title() ) ) {
-					$gateway_title = $invoice->get_gateway_title();
-
 					if ( $transaction_url = $invoice->get_transaction_url() ) {
 						$gateway_title = '<a href="' . esc_url( $transaction_url ) . '" target="_blank" title="' . esc_attr__( 'Open transaction link', 'invoicing' ) . '">' . $gateway_title . '</a>';
 					}
