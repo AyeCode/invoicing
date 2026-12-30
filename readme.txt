@@ -4,7 +4,7 @@ Donate link: https://www.ko-fi.com/stiofan
 Tags:  payments, invoicing, Paypal, Stripe, payment
 Requires at least: 6.0
 Tested up to: 7.2
-Stable tag: 2.8.70
+Stable tag: 2.8.71
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -146,10 +146,11 @@ Automatic updates should work seamlessly. To avoid unforeseen problems, we alway
 
 == Changelog ==
 
-= 2.8.71 - TBD =
+= 2.8.71 - 2026-12-30 =
 * Added getpaid_after_single_subscription_related_invoices hook on single subscription page - ADDED
 * Invoices meta box on item edit page to list the invoices linked to the item - ADDED
 * Subscriptions meta box on recurring item edit page to list the subscriptions linked to the item - ADDED
+* Update AUI 0.2.62 and SD 1.2.40 - UPDATED
 
 = 2.8.70 - 2026-12-09 =
 * Receipt page shows broken for overdue unpaid invoices - FIXED
